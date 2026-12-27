@@ -118,11 +118,11 @@ null usage scores, inconsistent country casing, missing industries. The M
 scripts in [`power-query/`](power-query/) clean each table (types, dedupe,
 null handling, standardisation) and generate DimDate.
 
-## How to open / rebuild
+## Implementation
 
 This repo contains the complete project package — data, Power Query, DAX,
 theme, model specification and page designs. To produce the `.pbix` in
-Power BI Desktop, follow [`powerbi/build-guide.md`](powerbi/build-guide.md)
+Power BI Desktop, follow [`powerbi/implementation-notes.md`](powerbi/implementation-notes.md)
 (≈45–60 minutes): load the Power Query scripts, create the relationships,
 mark DimDate, paste the DAX measures, apply `powerbi/theme.json`, and build
 the 4 pages to match the screenshots. Validate the Dec 2026 cards against
@@ -144,12 +144,12 @@ python scripts/build_dashboard_previews.py
 ├── data/data-dictionary.md
 ├── power-query/         M scripts (01–06)
 ├── dax/                 measures.dax, kpi-definitions.md
-├── powerbi/             model-specification.md, build-guide.md,
+├── powerbi/             model-specification.md, implementation-notes.md,
 │                        relationships.csv, theme.json
 ├── images/              4 report pages + model diagram
-├── scripts/             data generation, KPI validation, previews
+├── scripts/             data generation, KPI validation, chart generation
 ├── validation/          kpi-summary.json (generated)
-└── docs/                interview talk track, validation summary
+└── docs/                validation summary
 ```
 
 ## Limitations
@@ -165,6 +165,3 @@ python scripts/build_dashboard_previews.py
 - At-risk is a transparent rule (usage / recency / tickets), not a trained
   predictive model — a natural next step.
 
-## 2-minute interview talk track
-
-See [`docs/interview-talk-track.md`](docs/interview-talk-track.md).
