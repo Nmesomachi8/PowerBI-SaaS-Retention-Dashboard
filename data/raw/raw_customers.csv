@@ -1,0 +1,952 @@
+customer_key,customer_id,company_name,industry,country,channel_key,signup_month,signup_date,initial_plan_key,billing_cycle,cac_usd,engagement_baseline,status_dec_2026,cohort_month
+1,CUST-0001,Company 0001,Technology,Australia,2,2025-01,2025-01-01,3,Monthly,3813.0,64.6,Active,2025-01
+2,CUST-0002,Company 0002,Finance,Germany,1,2025-01,2025-01-01,1,Annual,1057.0,21.0,Active,2025-01
+3,CUST-0003,Company 0003,Media,United States,1,2025-01,2025-01-01,2,Annual,1305.0,72.4,Active,2025-01
+4,CUST-0004,Company 0004,Media,India,4,2025-01,2025-01-01,2,Monthly,2681.0,97.0,Active,2025-01
+5,CUST-0005,Company 0005,Technology,United States,2,2025-01,2025-01-01,1,Annual,1537.0,63.7,Active,2025-01
+6,CUST-0006,Company 0006,Finance,,1,2025-01,2025-01-01,1,Monthly,1017.0,86.0,Active,2025-01
+7,CUST-0007,Company 0007,Technology,Nigeria,1,2025-01,2025-01-01,2,Monthly,1405.0,57.1,Active,2025-01
+8,CUST-0008,Company 0008,Technology,United States,2,2025-01,2025-01-01,1,Annual,2935.0,48.5,Active,2025-01
+9,CUST-0009,Company 0009,Healthcare,Australia,1,2025-01,2025-01-01,2,Monthly,1318.0,39.9,Active,2025-01
+10,CUST-0010,Company 0010,Retail & E-commerce,Australia,2,2025-01,2025-01-01,3,Annual,6568.0,51.3,Active,2025-01
+11,CUST-0011,Company 0011,Manufacturing,Canada,3,2025-01,2025-01-01,2,Monthly,1283.0,70.5,Churned,2025-01
+12,CUST-0012,Company 0012,Finance,Canada,2,2025-01,2025-01-01,1,Annual,2646.0,72.9,Churned,2025-01
+13,CUST-0013,Company 0013,,United States,2,2025-01,2025-01-01,1,Annual,2248.0,63.1,Churned,2025-01
+14,CUST-0014,Company 0014,Retail & E-commerce,United Kingdom,6,2025-01,2025-01-01,3,Annual,17093.0,38.4,Active,2025-01
+15,CUST-0015,Company 0015,Healthcare,United States,1,2025-01,2025-01-01,1,Monthly,806.0,88.5,Churned,2025-01
+16,CUST-0016,Company 0016,Education,United States,4,2025-01,2025-01-01,3,Annual,2502.0,98.0,Active,2025-01
+17,CUST-0017,Company 0017,Finance,Australia,6,2025-01,2025-01-01,2,Monthly,10610.0,5.0,Churned,2025-01
+18,CUST-0018,Company 0018,Retail & E-commerce,Nigeria,1,2025-01,2025-01-01,2,Monthly,1313.0,43.9,Churned,2025-01
+19,CUST-0019,Company 0019,Technology,United Kingdom,5,2025-01,2025-01-01,3,Monthly,5689.0,91.6,Active,2025-01
+20,CUST-0020,Company 0020,Technology,,1,2025-01,2025-01-01,1,Annual,800.0,76.8,Active,2025-01
+21,CUST-0021,Company 0021,Professional Services,Germany,3,2025-01,2025-01-01,1,Monthly,773.0,5.0,Churned,2025-01
+22,CUST-0022,Company 0022,Technology,United Kingdom,1,2025-01,2025-01-01,1,Monthly,778.0,74.4,Active,2025-01
+23,CUST-0023,Company 0023,Professional Services,United States,6,2025-01,2025-01-01,3,Annual,13261.0,52.0,Active,2025-01
+24,CUST-0024,Company 0024,Finance,Netherlands,3,2025-01,2025-01-01,1,Monthly,799.0,61.3,Churned,2025-01
+25,CUST-0025,Company 0025,Media,,6,2025-01,2025-01-01,2,Monthly,8060.0,58.7,Active,2025-01
+26,CUST-0026,Company 0026,Technology,United States,4,2025-01,2025-01-01,1,Monthly,1327.0,49.5,Churned,2025-01
+27,CUST-0027,Company 0027,Media,United States,3,2025-01,2025-01-01,3,Monthly,1669.0,62.8,Active,2025-01
+28,CUST-0028,Company 0028,Retail & E-commerce,,4,2025-02,2025-02-01,1,Monthly,1075.0,87.1,Active,2025-02
+29,CUST-0029,Company 0029,Retail & E-commerce,United States,1,2025-02,2025-02-01,1,Annual,687.0,69.9,Churned,2025-02
+30,CUST-0030,Company 0030,Finance,United States,2,2025-02,2025-02-01,1,Monthly,5111.0,47.7,Churned,2025-02
+31,CUST-0031,Company 0031,Manufacturing,Australia,3,2025-02,2025-02-01,1,Annual,623.0,36.3,Churned,2025-02
+32,CUST-0032,Company 0032,Manufacturing,Nigeria,2,2025-02,2025-02-01,3,Monthly,6878.0,67.4,Churned,2025-02
+33,CUST-0033,Company 0033,Professional Services,India,2,2025-02,2025-02-01,1,Monthly,2765.0,48.1,Active,2025-02
+34,CUST-0034,Company 0034,Education,United States,2,2025-02,2025-02-01,2,Annual,4024.0,41.9,Active,2025-02
+35,CUST-0035,Company 0035,Finance,Nigeria,5,2025-02,2025-02-01,3,Annual,10121.0,64.0,Active,2025-02
+36,CUST-0036,Company 0036,Healthcare,Australia,1,2025-02,2025-02-01,1,Monthly,712.0,38.2,Churned,2025-02
+37,CUST-0037,Company 0037,Healthcare,Germany,4,2025-02,2025-02-01,1,Monthly,1840.0,98.0,Churned,2025-02
+38,CUST-0038,Company 0038,Education,Canada,3,2025-02,2025-02-01,1,Monthly,883.0,77.2,Churned,2025-02
+39,CUST-0039,Company 0039,Media,Australia,5,2025-02,2025-02-01,2,Annual,4692.0,40.0,Active,2025-02
+40,CUST-0040,Company 0040,Manufacturing,United States,1,2025-02,2025-02-01,1,Monthly,1013.0,98.0,Active,2025-02
+41,CUST-0041,Company 0041,Healthcare,United States,1,2025-02,2025-02-01,3,Annual,2184.0,98.0,Active,2025-02
+42,CUST-0042,Company 0042,Technology,United Kingdom,2,2025-02,2025-02-01,2,Annual,5585.0,57.9,Active,2025-02
+43,CUST-0043,Company 0043,Healthcare,Germany,1,2025-02,2025-02-01,1,Monthly,737.0,38.4,Churned,2025-02
+44,CUST-0044,Company 0044,Retail & E-commerce,United Kingdom,1,2025-02,2025-02-01,2,Monthly,1189.0,62.7,Active,2025-02
+45,CUST-0045,Company 0045,Healthcare,United States,3,2025-02,2025-02-01,1,Monthly,822.0,50.2,Churned,2025-02
+46,CUST-0046,Company 0046,Manufacturing,United States,1,2025-02,2025-02-01,2,Annual,2053.0,74.2,Active,2025-02
+47,CUST-0047,Company 0047,Technology,Germany,2,2025-02,2025-02-01,2,Annual,3919.0,61.4,Active,2025-02
+48,CUST-0048,Company 0048,Healthcare,United States,1,2025-02,2025-02-01,2,Annual,1574.0,47.5,Churned,2025-02
+49,CUST-0049,Company 0049,Manufacturing,United States,1,2025-02,2025-02-01,3,Annual,3085.0,46.2,Active,2025-02
+50,CUST-0050,Company 0050,Retail & E-commerce,United States,1,2025-02,2025-02-01,3,Annual,1854.0,72.1,Active,2025-02
+51,CUST-0051,Company 0051,Healthcare,United States,3,2025-02,2025-02-01,1,Annual,732.0,41.7,Churned,2025-02
+52,CUST-0052,Company 0052,Education,Nigeria,4,2025-02,2025-02-01,1,Monthly,633.0,49.4,Churned,2025-02
+53,CUST-0053,Company 0053,Finance,India,1,2025-02,2025-02-01,2,Monthly,2018.0,75.0,Active,2025-02
+54,CUST-0054,Company 0054,Retail & E-commerce,,5,2025-03,2025-03-01,2,Monthly,6000.0,85.7,Active,2025-03
+55,CUST-0055,Company 0055,Media,United States,1,2025-03,2025-03-01,2,Monthly,1402.0,34.1,Churned,2025-03
+56,CUST-0056,Company 0056,Education,,3,2025-03,2025-03-01,2,Monthly,1317.0,29.3,Churned,2025-03
+57,CUST-0057,Company 0057,Professional Services,United States,2,2025-03,2025-03-01,1,Monthly,3303.0,33.4,Active,2025-03
+58,CUST-0058,Company 0058,Finance,United Kingdom,3,2025-03,2025-03-01,2,Monthly,1353.0,55.1,Churned,2025-03
+59,CUST-0059,Company 0059,Healthcare,Germany,5,2025-03,2025-03-01,3,Monthly,8404.0,51.6,Active,2025-03
+60,CUST-0060,Company 0060,Retail & E-commerce,United States,5,2025-03,2025-03-01,3,Monthly,8822.0,67.6,Active,2025-03
+61,CUST-0061,Company 0061,Technology,United States,2,2025-03,2025-03-01,1,Annual,1671.0,39.5,Active,2025-03
+62,CUST-0062,Company 0062,Professional Services,United States,4,2025-03,2025-03-01,1,Monthly,1192.0,98.0,Active,2025-03
+63,CUST-0063,Company 0063,Education,United Kingdom,3,2025-03,2025-03-01,3,Annual,2224.0,74.7,Churned,2025-03
+64,CUST-0064,Company 0064,Healthcare,United States,6,2025-03,2025-03-01,3,Monthly,7006.0,28.3,Churned,2025-03
+65,CUST-0065,Company 0065,Professional Services,Australia,3,2025-03,2025-03-01,1,Monthly,821.0,29.6,Churned,2025-03
+66,CUST-0066,Company 0066,,United Kingdom,3,2025-03,2025-03-01,2,Annual,949.0,67.3,Active,2025-03
+67,CUST-0067,Company 0067,Professional Services,United States,3,2025-03,2025-03-01,1,Monthly,750.0,52.2,Churned,2025-03
+68,CUST-0068,Company 0068,Media,Germany,4,2025-03,2025-03-01,1,Monthly,764.0,67.4,Churned,2025-03
+69,CUST-0069,Company 0069,Professional Services,United States,4,2025-03,2025-03-01,2,Annual,1770.0,67.5,Churned,2025-03
+70,CUST-0070,Company 0070,Technology,United Kingdom,2,2025-03,2025-03-01,1,Monthly,3812.0,83.4,Churned,2025-03
+71,CUST-0071,Company 0071,Retail & E-commerce,United States,2,2025-03,2025-03-01,2,Monthly,3841.0,49.3,Churned,2025-03
+72,CUST-0072,Company 0072,Finance,Canada,3,2025-03,2025-03-01,1,Monthly,889.0,63.5,Churned,2025-03
+73,CUST-0073,Company 0073,Professional Services,Germany,3,2025-03,2025-03-01,1,Monthly,889.0,64.6,Churned,2025-03
+74,CUST-0074,Company 0074,Media,Canada,1,2025-03,2025-03-01,2,Annual,1252.0,50.7,Churned,2025-03
+75,CUST-0075,Company 0075,Manufacturing,United States,3,2025-03,2025-03-01,2,Monthly,1729.0,90.4,Churned,2025-03
+76,CUST-0076,Company 0076,Finance,Netherlands,3,2025-03,2025-03-01,1,Monthly,458.0,52.4,Churned,2025-03
+77,CUST-0077,Company 0077,Technology,,1,2025-03,2025-03-01,1,Annual,770.0,63.5,Churned,2025-03
+78,CUST-0078,Company 0078,Healthcare,United States,2,2025-03,2025-03-01,2,Monthly,4100.0,51.9,Churned,2025-03
+79,CUST-0079,Company 0079,Media,United Kingdom,1,2025-03,2025-03-01,2,Monthly,1356.0,72.5,Churned,2025-03
+80,CUST-0080,Company 0080,Professional Services,United States,1,2025-03,2025-03-01,1,Monthly,948.0,51.9,Churned,2025-03
+81,CUST-0081,Company 0081,Retail & E-commerce,Germany,3,2025-03,2025-03-01,1,Monthly,414.0,45.9,Churned,2025-03
+82,CUST-0082,Company 0082,Retail & E-commerce,United Kingdom,5,2025-03,2025-03-01,2,Annual,4477.0,49.1,Active,2025-03
+83,CUST-0083,Company 0083,Manufacturing,India,2,2025-03,2025-03-01,2,Monthly,6634.0,74.7,Churned,2025-03
+84,CUST-0084,Company 0084,Healthcare,Germany,1,2025-03,2025-03-01,1,Annual,647.0,95.2,Active,2025-03
+85,CUST-0085,Company 0085,Finance,United States,3,2025-04,2025-04-01,1,Monthly,729.0,55.7,Active,2025-04
+86,CUST-0086,Company 0086,Finance,United States,2,2025-04,2025-04-01,2,Annual,3342.0,51.6,Active,2025-04
+87,CUST-0087,Company 0087,Professional Services,United States,3,2025-04,2025-04-01,2,Annual,796.0,82.5,Active,2025-04
+88,CUST-0088,Company 0088,Education,United States,3,2025-04,2025-04-01,1,Monthly,584.0,51.1,Churned,2025-04
+89,CUST-0089,Company 0089,Manufacturing,India,3,2025-04,2025-04-01,2,Monthly,1157.0,25.9,Churned,2025-04
+90,CUST-0090,Company 0090,Finance,Nigeria,5,2025-04,2025-04-01,2,Monthly,4644.0,73.1,Churned,2025-04
+91,CUST-0091,Company 0091,Retail & E-commerce,United States,1,2025-04,2025-04-01,2,Annual,1302.0,63.9,Active,2025-04
+92,CUST-0092,Company 0092,Finance,United Kingdom,2,2025-04,2025-04-01,1,Monthly,2737.0,40.4,Churned,2025-04
+93,CUST-0093,Company 0093,Education,Nigeria,3,2025-04,2025-04-01,1,Annual,1018.0,32.9,Churned,2025-04
+94,CUST-0094,Company 0094,Media,United States,3,2025-04,2025-04-01,1,Monthly,570.0,57.6,Active,2025-04
+95,CUST-0095,Company 0095,Education,United States,6,2025-04,2025-04-01,2,Monthly,8698.0,98.0,Active,2025-04
+96,CUST-0096,Company 0096,Education,Germany,1,2025-04,2025-04-01,1,Monthly,1259.0,56.4,Churned,2025-04
+97,CUST-0097,Company 0097,Healthcare,United States,1,2025-04,2025-04-01,1,Monthly,604.0,60.5,Churned,2025-04
+98,CUST-0098,Company 0098,Retail & E-commerce,Germany,5,2025-04,2025-04-01,2,Annual,4378.0,37.0,Active,2025-04
+99,CUST-0099,Company 0099,Education,United Kingdom,2,2025-04,2025-04-01,1,Monthly,2391.0,61.2,Churned,2025-04
+100,CUST-0100,Company 0100,Media,United States,1,2025-04,2025-04-01,1,Monthly,793.0,59.1,Churned,2025-04
+101,CUST-0101,Company 0101,Technology,United States,2,2025-04,2025-04-01,2,Monthly,3401.0,24.9,Churned,2025-04
+102,CUST-0102,Company 0102,Finance,United States,1,2025-04,2025-04-01,1,Monthly,961.0,51.1,Active,2025-04
+103,CUST-0103,Company 0103,Manufacturing,United States,4,2025-04,2025-04-01,2,Monthly,1369.0,76.9,Active,2025-04
+104,CUST-0104,Company 0104,Education,Germany,1,2025-04,2025-04-01,2,Monthly,1415.0,98.0,Churned,2025-04
+105,CUST-0105,Company 0105,Manufacturing,United States,1,2025-04,2025-04-01,1,Monthly,1098.0,56.6,Churned,2025-04
+106,CUST-0106,Company 0106,Healthcare,United States,2,2025-04,2025-04-01,1,Monthly,2285.0,85.0,Active,2025-04
+107,CUST-0107,Company 0107,Technology,Canada,2,2025-04,2025-04-01,1,Annual,2075.0,56.3,Churned,2025-04
+108,CUST-0108,Company 0108,Media,United States,2,2025-04,2025-04-01,2,Annual,5461.0,39.2,Churned,2025-04
+109,CUST-0109,Company 0109,Retail & E-commerce,Canada,4,2025-04,2025-04-01,2,Monthly,2300.0,60.1,Active,2025-04
+110,CUST-0110,Company 0110,,United States,1,2025-04,2025-04-01,1,Annual,545.0,58.8,Active,2025-04
+111,CUST-0111,Company 0111,Healthcare,Germany,2,2025-04,2025-04-01,2,Annual,5410.0,29.2,Active,2025-04
+112,CUST-0112,Company 0112,Retail & E-commerce,United States,4,2025-04,2025-04-01,2,Monthly,1537.0,98.0,Churned,2025-04
+113,CUST-0113,Company 0113,Professional Services,United States,1,2025-04,2025-04-01,1,Annual,1130.0,72.8,Active,2025-04
+114,CUST-0114,Company 0114,,Nigeria,2,2025-04,2025-04-01,1,Monthly,2606.0,81.4,Active,2025-04
+115,CUST-0115,Company 0115,Finance,United States,2,2025-04,2025-04-01,1,Monthly,1990.0,60.8,Churned,2025-04
+116,CUST-0116,Company 0116,Retail & E-commerce,United States,3,2025-05,2025-05-01,1,Monthly,580.0,55.4,Churned,2025-05
+117,CUST-0117,Company 0117,Education,,1,2025-05,2025-05-01,1,Monthly,938.0,61.3,Active,2025-05
+118,CUST-0118,Company 0118,Manufacturing,Germany,1,2025-05,2025-05-01,1,Monthly,903.0,71.6,Active,2025-05
+119,CUST-0119,Company 0119,Education,India,4,2025-05,2025-05-01,1,Monthly,1130.0,68.3,Active,2025-05
+120,CUST-0120,Company 0120,,United States,1,2025-05,2025-05-01,1,Monthly,1031.0,60.7,Active,2025-05
+121,CUST-0121,Company 0121,Manufacturing,Germany,2,2025-05,2025-05-01,2,Monthly,4655.0,43.4,Active,2025-05
+122,CUST-0122,Company 0122,Manufacturing,Australia,1,2025-05,2025-05-01,2,Annual,1585.0,64.8,Active,2025-05
+123,CUST-0123,Company 0123,Manufacturing,United States,6,2025-05,2025-05-01,2,Annual,6906.0,55.8,Active,2025-05
+124,CUST-0124,Company 0124,Media,Netherlands,1,2025-05,2025-05-01,2,Annual,1037.0,32.8,Active,2025-05
+125,CUST-0125,Company 0125,Media,India,3,2025-05,2025-05-01,2,Annual,898.0,40.9,Churned,2025-05
+126,CUST-0126,Company 0126,Education,United States,6,2025-05,2025-05-01,2,Monthly,9778.0,70.0,Active,2025-05
+127,CUST-0127,Company 0127,Technology,Germany,4,2025-05,2025-05-01,3,Monthly,2994.0,69.1,Active,2025-05
+128,CUST-0128,Company 0128,Healthcare,United Kingdom,4,2025-05,2025-05-01,2,Monthly,2587.0,44.2,Active,2025-05
+129,CUST-0129,Company 0129,Professional Services,United States,4,2025-05,2025-05-01,2,Annual,1903.0,56.5,Active,2025-05
+130,CUST-0130,Company 0130,Manufacturing,United Kingdom,3,2025-05,2025-05-01,1,Annual,961.0,59.3,Active,2025-05
+131,CUST-0131,Company 0131,Media,Nigeria,2,2025-05,2025-05-01,1,Monthly,2627.0,66.5,Active,2025-05
+132,CUST-0132,Company 0132,Technology,Canada,3,2025-05,2025-05-01,1,Annual,495.0,20.9,Churned,2025-05
+133,CUST-0133,Company 0133,Finance,United Kingdom,4,2025-05,2025-05-01,1,Monthly,1029.0,85.4,Active,2025-05
+134,CUST-0134,Company 0134,Retail & E-commerce,Nigeria,2,2025-05,2025-05-01,1,Monthly,1943.0,82.6,Churned,2025-05
+135,CUST-0135,Company 0135,Education,United States,1,2025-05,2025-05-01,3,Annual,1482.0,56.6,Active,2025-05
+136,CUST-0136,Company 0136,Manufacturing,United States,3,2025-05,2025-05-01,2,Monthly,915.0,55.5,Active,2025-05
+137,CUST-0137,Company 0137,Education,Nigeria,1,2025-05,2025-05-01,1,Monthly,703.0,69.7,Churned,2025-05
+138,CUST-0138,Company 0138,Technology,Nigeria,3,2025-05,2025-05-01,1,Monthly,652.0,44.8,Churned,2025-05
+139,CUST-0139,Company 0139,Manufacturing,United States,1,2025-05,2025-05-01,2,Monthly,2227.0,86.7,Active,2025-05
+140,CUST-0140,Company 0140,Media,United States,2,2025-05,2025-05-01,3,Monthly,7968.0,76.0,Active,2025-05
+141,CUST-0141,Company 0141,Education,United States,3,2025-05,2025-05-01,1,Monthly,575.0,97.6,Churned,2025-05
+142,CUST-0142,Company 0142,Retail & E-commerce,Netherlands,2,2025-05,2025-05-01,1,Monthly,2541.0,48.7,Active,2025-05
+143,CUST-0143,Company 0143,Healthcare,,2,2025-05,2025-05-01,1,Monthly,2789.0,11.5,Churned,2025-05
+144,CUST-0144,Company 0144,Finance,United States,6,2025-05,2025-05-01,2,Annual,8598.0,49.5,Active,2025-05
+145,CUST-0145,Company 0145,Retail & E-commerce,United States,3,2025-05,2025-05-01,2,Annual,1281.0,49.7,Active,2025-05
+146,CUST-0146,Company 0146,Media,India,3,2025-06,2025-06-01,2,Monthly,1043.0,75.3,Active,2025-06
+147,CUST-0147,Company 0147,Healthcare,Australia,1,2025-06,2025-06-01,1,Annual,735.0,52.9,Churned,2025-06
+148,CUST-0148,Company 0148,Manufacturing,Canada,2,2025-06,2025-06-01,1,Annual,3713.0,39.0,Churned,2025-06
+149,CUST-0149,Company 0149,Finance,Germany,2,2025-06,2025-06-01,2,Monthly,2721.0,69.3,Active,2025-06
+150,CUST-0150,Company 0150,Professional Services,United Kingdom,1,2025-06,2025-06-01,2,Monthly,1487.0,76.7,Active,2025-06
+151,CUST-0151,Company 0151,Finance,Nigeria,3,2025-06,2025-06-01,1,Annual,803.0,67.7,Active,2025-06
+152,CUST-0152,Company 0152,Healthcare,United States,6,2025-06,2025-06-01,3,Monthly,12414.0,72.8,Churned,2025-06
+153,CUST-0153,Company 0153,Manufacturing,United Kingdom,3,2025-06,2025-06-01,1,Monthly,684.0,53.6,Churned,2025-06
+154,CUST-0154,Company 0154,Professional Services,United States,3,2025-06,2025-06-01,1,Annual,485.0,93.9,Churned,2025-06
+155,CUST-0155,Company 0155,Manufacturing,United States,4,2025-06,2025-06-01,2,Monthly,2363.0,48.5,Active,2025-06
+156,CUST-0156,Company 0156,Media,Canada,1,2025-06,2025-06-01,1,Monthly,872.0,75.7,Churned,2025-06
+157,CUST-0157,Company 0157,Finance,United States,4,2025-06,2025-06-01,1,Monthly,1544.0,79.1,Active,2025-06
+158,CUST-0158,Company 0158,,Nigeria,2,2025-06,2025-06-01,2,Monthly,3557.0,70.2,Active,2025-06
+159,CUST-0159,Company 0159,,United States,3,2025-06,2025-06-01,1,Monthly,544.0,44.1,Churned,2025-06
+160,CUST-0160,Company 0160,Healthcare,United States,3,2025-06,2025-06-01,1,Monthly,629.0,64.1,Active,2025-06
+161,CUST-0161,Company 0161,Finance,Canada,2,2025-06,2025-06-01,2,Monthly,3773.0,23.5,Active,2025-06
+162,CUST-0162,Company 0162,,Netherlands,6,2025-06,2025-06-01,2,Monthly,6441.0,98.0,Churned,2025-06
+163,CUST-0163,Company 0163,Media,United States,1,2025-06,2025-06-01,3,Monthly,2022.0,48.9,Active,2025-06
+164,CUST-0164,Company 0164,Media,United States,6,2025-06,2025-06-01,3,Monthly,18192.0,45.0,Active,2025-06
+165,CUST-0165,Company 0165,Finance,Australia,4,2025-06,2025-06-01,1,Monthly,1923.0,85.5,Active,2025-06
+166,CUST-0166,Company 0166,Education,United States,3,2025-06,2025-06-01,2,Annual,766.0,55.3,Active,2025-06
+167,CUST-0167,Company 0167,Professional Services,United Kingdom,4,2025-06,2025-06-01,1,Annual,911.0,86.6,Active,2025-06
+168,CUST-0168,Company 0168,Finance,United States,5,2025-06,2025-06-01,2,Monthly,6600.0,95.7,Active,2025-06
+169,CUST-0169,Company 0169,Professional Services,United States,3,2025-06,2025-06-01,1,Monthly,915.0,89.1,Active,2025-06
+170,CUST-0170,Company 0170,Media,Australia,3,2025-06,2025-06-01,2,Monthly,1000.0,35.0,Churned,2025-06
+171,CUST-0171,Company 0171,Finance,India,1,2025-06,2025-06-01,1,Monthly,726.0,39.5,Churned,2025-06
+172,CUST-0172,Company 0172,Finance,United Kingdom,4,2025-06,2025-06-01,1,Annual,1073.0,68.5,Churned,2025-06
+173,CUST-0173,Company 0173,Media,United Kingdom,3,2025-06,2025-06-01,1,Monthly,974.0,50.5,Churned,2025-06
+174,CUST-0174,Company 0174,Finance,United States,3,2025-06,2025-06-01,2,Monthly,1271.0,60.6,Churned,2025-06
+175,CUST-0175,Company 0175,Professional Services,Nigeria,2,2025-06,2025-06-01,1,Monthly,2385.0,54.0,Churned,2025-06
+176,CUST-0176,Company 0176,Technology,Australia,1,2025-06,2025-06-01,1,Monthly,925.0,34.7,Churned,2025-06
+177,CUST-0177,Company 0177,Education,Netherlands,2,2025-06,2025-06-01,2,Monthly,4515.0,10.9,Churned,2025-06
+178,CUST-0178,Company 0178,Education,Germany,3,2025-07,2025-07-01,1,Monthly,914.0,41.1,Churned,2025-07
+179,CUST-0179,Company 0179,Finance,Canada,4,2025-07,2025-07-01,1,Annual,1087.0,85.1,Active,2025-07
+180,CUST-0180,Company 0180,Manufacturing,United States,2,2025-07,2025-07-01,1,Monthly,1660.0,27.2,Active,2025-07
+181,CUST-0181,Company 0181,Media,United States,3,2025-07,2025-07-01,2,Monthly,1543.0,37.7,Active,2025-07
+182,CUST-0182,Company 0182,Education,,1,2025-07,2025-07-01,2,Monthly,1862.0,83.3,Churned,2025-07
+183,CUST-0183,Company 0183,Professional Services,United Kingdom,3,2025-07,2025-07-01,1,Monthly,736.0,27.6,Churned,2025-07
+184,CUST-0184,Company 0184,Manufacturing,United States,1,2025-07,2025-07-01,1,Annual,819.0,65.7,Active,2025-07
+185,CUST-0185,Company 0185,Technology,United States,1,2025-07,2025-07-01,1,Monthly,1148.0,63.1,Churned,2025-07
+186,CUST-0186,Company 0186,Healthcare,Australia,5,2025-07,2025-07-01,3,Annual,13996.0,91.0,Active,2025-07
+187,CUST-0187,Company 0187,Healthcare,Canada,1,2025-07,2025-07-01,2,Annual,2688.0,73.9,Active,2025-07
+188,CUST-0188,Company 0188,Education,Nigeria,2,2025-07,2025-07-01,2,Annual,5416.0,12.1,Active,2025-07
+189,CUST-0189,Company 0189,Education,Germany,3,2025-07,2025-07-01,1,Annual,801.0,46.3,Active,2025-07
+190,CUST-0190,Company 0190,Media,,3,2025-07,2025-07-01,2,Annual,1242.0,46.8,Active,2025-07
+191,CUST-0191,Company 0191,Media,United States,6,2025-07,2025-07-01,2,Monthly,11353.0,96.9,Active,2025-07
+192,CUST-0192,Company 0192,Retail & E-commerce,United Kingdom,3,2025-07,2025-07-01,1,Monthly,874.0,51.5,Churned,2025-07
+193,CUST-0193,Company 0193,Technology,Nigeria,4,2025-07,2025-07-01,2,Monthly,2001.0,81.5,Active,2025-07
+194,CUST-0194,Company 0194,Education,Nigeria,2,2025-07,2025-07-01,1,Monthly,2523.0,61.3,Active,2025-07
+195,CUST-0195,Company 0195,Finance,United States,1,2025-07,2025-07-01,1,Annual,789.0,71.7,Active,2025-07
+196,CUST-0196,Company 0196,Technology,India,1,2025-07,2025-07-01,1,Monthly,991.0,44.6,Churned,2025-07
+197,CUST-0197,Company 0197,Education,India,2,2025-07,2025-07-01,2,Annual,3918.0,60.3,Churned,2025-07
+198,CUST-0198,Company 0198,Education,United Kingdom,1,2025-07,2025-07-01,1,Monthly,1020.0,87.5,Active,2025-07
+199,CUST-0199,Company 0199,Retail & E-commerce,Australia,1,2025-07,2025-07-01,2,Annual,910.0,98.0,Active,2025-07
+200,CUST-0200,Company 0200,Professional Services,United Kingdom,3,2025-07,2025-07-01,1,Monthly,749.0,71.4,Active,2025-07
+201,CUST-0201,Company 0201,,United States,1,2025-07,2025-07-01,1,Monthly,1272.0,86.3,Active,2025-07
+202,CUST-0202,Company 0202,Retail & E-commerce,,3,2025-07,2025-07-01,2,Monthly,935.0,28.3,Churned,2025-07
+203,CUST-0203,Company 0203,Education,Germany,5,2025-07,2025-07-01,3,Monthly,9087.0,98.0,Active,2025-07
+204,CUST-0204,Company 0204,Media,United States,2,2025-07,2025-07-01,1,Monthly,2523.0,44.8,Churned,2025-07
+205,CUST-0205,Company 0205,Healthcare,Canada,1,2025-07,2025-07-01,1,Monthly,960.0,57.5,Active,2025-07
+206,CUST-0206,Company 0206,Manufacturing,Nigeria,3,2025-07,2025-07-01,2,Monthly,1060.0,61.5,Active,2025-07
+207,CUST-0207,Company 0207,,India,1,2025-07,2025-07-01,1,Monthly,1094.0,83.0,Active,2025-07
+208,CUST-0208,Company 0208,Media,Canada,5,2025-07,2025-07-01,2,Annual,6404.0,85.9,Active,2025-07
+209,CUST-0209,Company 0209,Finance,United States,3,2025-08,2025-08-01,3,Monthly,2268.0,14.3,Active,2025-08
+210,CUST-0210,Company 0210,Technology,Germany,1,2025-08,2025-08-01,2,Annual,1630.0,81.3,Churned,2025-08
+211,CUST-0211,Company 0211,Technology,,6,2025-08,2025-08-01,2,Monthly,9065.0,98.0,Churned,2025-08
+212,CUST-0212,Company 0212,Education,Nigeria,1,2025-08,2025-08-01,2,Monthly,1643.0,56.2,Active,2025-08
+213,CUST-0213,Company 0213,Professional Services,India,5,2025-08,2025-08-01,3,Annual,11990.0,98.0,Active,2025-08
+214,CUST-0214,Company 0214,Manufacturing,Australia,3,2025-08,2025-08-01,1,Monthly,690.0,78.3,Churned,2025-08
+215,CUST-0215,Company 0215,Manufacturing,United States,1,2025-08,2025-08-01,3,Annual,1229.0,78.6,Active,2025-08
+216,CUST-0216,Company 0216,Technology,United Kingdom,1,2025-08,2025-08-01,1,Monthly,670.0,60.7,Churned,2025-08
+217,CUST-0217,Company 0217,Media,Canada,2,2025-08,2025-08-01,2,Monthly,2365.0,54.1,Active,2025-08
+218,CUST-0218,Company 0218,Professional Services,Nigeria,2,2025-08,2025-08-01,1,Monthly,3134.0,76.1,Active,2025-08
+219,CUST-0219,Company 0219,Healthcare,Canada,6,2025-08,2025-08-01,2,Annual,8802.0,38.2,Active,2025-08
+220,CUST-0220,Company 0220,Manufacturing,,4,2025-08,2025-08-01,1,Monthly,1958.0,75.0,Active,2025-08
+221,CUST-0221,Company 0221,Healthcare,,1,2025-08,2025-08-01,1,Monthly,1158.0,51.1,Churned,2025-08
+222,CUST-0222,Company 0222,Technology,United States,1,2025-08,2025-08-01,2,Monthly,1321.0,83.0,Active,2025-08
+223,CUST-0223,Company 0223,Media,India,5,2025-08,2025-08-01,2,Annual,3457.0,60.0,Active,2025-08
+224,CUST-0224,Company 0224,Manufacturing,Nigeria,6,2025-08,2025-08-01,2,Annual,8380.0,38.2,Active,2025-08
+225,CUST-0225,Company 0225,Education,United States,4,2025-08,2025-08-01,3,Annual,3270.0,44.7,Churned,2025-08
+226,CUST-0226,Company 0226,Education,Australia,1,2025-08,2025-08-01,1,Monthly,1169.0,63.1,Churned,2025-08
+227,CUST-0227,Company 0227,Finance,United States,6,2025-08,2025-08-01,3,Annual,13106.0,65.8,Churned,2025-08
+228,CUST-0228,Company 0228,Retail & E-commerce,Germany,6,2025-08,2025-08-01,2,Monthly,13474.0,43.3,Active,2025-08
+229,CUST-0229,Company 0229,Finance,United Kingdom,2,2025-08,2025-08-01,3,Monthly,4554.0,38.0,Active,2025-08
+230,CUST-0230,Company 0230,Technology,Australia,2,2025-08,2025-08-01,1,Monthly,2037.0,72.2,Churned,2025-08
+231,CUST-0231,Company 0231,Finance,United States,1,2025-08,2025-08-01,1,Annual,585.0,71.2,Active,2025-08
+232,CUST-0232,Company 0232,Healthcare,United States,3,2025-08,2025-08-01,1,Monthly,1007.0,22.8,Churned,2025-08
+233,CUST-0233,Company 0233,Technology,Germany,4,2025-08,2025-08-01,1,Monthly,614.0,76.7,Active,2025-08
+234,CUST-0234,Company 0234,Healthcare,United States,4,2025-08,2025-08-01,1,Monthly,1483.0,65.0,Churned,2025-08
+235,CUST-0235,Company 0235,Finance,United States,2,2025-08,2025-08-01,1,Annual,3140.0,60.2,Active,2025-08
+236,CUST-0236,Company 0236,Healthcare,United States,4,2025-08,2025-08-01,2,Annual,1366.0,79.9,Active,2025-08
+237,CUST-0237,Company 0237,Retail & E-commerce,Germany,1,2025-08,2025-08-01,1,Monthly,718.0,62.8,Churned,2025-08
+238,CUST-0238,Company 0238,Media,United States,1,2025-08,2025-08-01,1,Monthly,723.0,63.3,Active,2025-08
+239,CUST-0239,Company 0239,,United States,2,2025-08,2025-08-01,1,Annual,2721.0,29.3,Churned,2025-08
+240,CUST-0240,Company 0240,Education,Netherlands,3,2025-08,2025-08-01,1,Annual,513.0,33.2,Churned,2025-08
+241,CUST-0241,Company 0241,Healthcare,Australia,2,2025-09,2025-09-01,3,Annual,5833.0,77.6,Active,2025-09
+242,CUST-0242,Company 0242,Finance,Germany,6,2025-09,2025-09-01,2,Monthly,8366.0,50.0,Active,2025-09
+243,CUST-0243,Company 0243,Professional Services,India,1,2025-09,2025-09-01,3,Annual,4078.0,78.7,Active,2025-09
+244,CUST-0244,Company 0244,Education,India,2,2025-09,2025-09-01,2,Monthly,3381.0,35.0,Active,2025-09
+245,CUST-0245,Company 0245,Education,,1,2025-09,2025-09-01,1,Monthly,821.0,67.0,Active,2025-09
+246,CUST-0246,Company 0246,Education,United States,6,2025-09,2025-09-01,3,Annual,11242.0,44.6,Active,2025-09
+247,CUST-0247,Company 0247,Finance,United States,3,2025-09,2025-09-01,1,Annual,736.0,7.8,Churned,2025-09
+248,CUST-0248,Company 0248,Technology,Nigeria,4,2025-09,2025-09-01,2,Monthly,1951.0,79.5,Active,2025-09
+249,CUST-0249,Company 0249,Education,,4,2025-09,2025-09-01,2,Annual,2446.0,85.7,Active,2025-09
+250,CUST-0250,Company 0250,,United States,2,2025-09,2025-09-01,1,Monthly,2058.0,50.3,Churned,2025-09
+251,CUST-0251,Company 0251,Media,Canada,1,2025-09,2025-09-01,1,Annual,901.0,74.0,Active,2025-09
+252,CUST-0252,Company 0252,Education,United States,1,2025-09,2025-09-01,2,Monthly,1110.0,91.8,Active,2025-09
+253,CUST-0253,Company 0253,Professional Services,Nigeria,2,2025-09,2025-09-01,2,Monthly,4007.0,79.0,Churned,2025-09
+254,CUST-0254,Company 0254,Education,United Kingdom,3,2025-09,2025-09-01,1,Monthly,393.0,65.9,Active,2025-09
+255,CUST-0255,Company 0255,Retail & E-commerce,United States,4,2025-09,2025-09-01,1,Monthly,1549.0,91.0,Active,2025-09
+256,CUST-0256,Company 0256,Professional Services,Nigeria,1,2025-09,2025-09-01,1,Monthly,824.0,79.3,Churned,2025-09
+257,CUST-0257,Company 0257,Professional Services,Canada,4,2025-09,2025-09-01,2,Monthly,1414.0,75.9,Active,2025-09
+258,CUST-0258,Company 0258,Manufacturing,United States,4,2025-09,2025-09-01,1,Monthly,868.0,62.8,Churned,2025-09
+259,CUST-0259,Company 0259,Education,Nigeria,1,2025-09,2025-09-01,1,Monthly,836.0,58.2,Churned,2025-09
+260,CUST-0260,Company 0260,Media,United Kingdom,4,2025-09,2025-09-01,3,Annual,3698.0,71.7,Active,2025-09
+261,CUST-0261,Company 0261,Retail & E-commerce,,1,2025-09,2025-09-01,2,Annual,2100.0,64.3,Active,2025-09
+262,CUST-0262,Company 0262,Retail & E-commerce,Canada,4,2025-09,2025-09-01,2,Monthly,1830.0,67.4,Active,2025-09
+263,CUST-0263,Company 0263,Professional Services,Netherlands,6,2025-09,2025-09-01,1,Monthly,7736.0,62.6,Active,2025-09
+264,CUST-0264,Company 0264,Education,United States,1,2025-09,2025-09-01,2,Annual,1243.0,48.9,Churned,2025-09
+265,CUST-0265,Company 0265,Manufacturing,Nigeria,3,2025-09,2025-09-01,1,Monthly,734.0,58.0,Churned,2025-09
+266,CUST-0266,Company 0266,Finance,Netherlands,4,2025-09,2025-09-01,2,Monthly,2510.0,89.0,Active,2025-09
+267,CUST-0267,Company 0267,Education,Germany,4,2025-09,2025-09-01,1,Annual,1160.0,71.9,Active,2025-09
+268,CUST-0268,Company 0268,Manufacturing,United States,3,2025-09,2025-09-01,1,Monthly,485.0,60.4,Churned,2025-09
+269,CUST-0269,Company 0269,Education,United States,6,2025-09,2025-09-01,3,Monthly,9737.0,62.3,Active,2025-09
+270,CUST-0270,Company 0270,Professional Services,United States,2,2025-09,2025-09-01,1,Annual,2470.0,66.9,Active,2025-09
+271,CUST-0271,Company 0271,Media,,3,2025-09,2025-09-01,2,Annual,1213.0,37.4,Active,2025-09
+272,CUST-0272,Company 0272,Education,Netherlands,5,2025-09,2025-09-01,2,Monthly,3750.0,98.0,Active,2025-09
+273,CUST-0273,Company 0273,Technology,India,3,2025-09,2025-09-01,1,Monthly,707.0,75.7,Active,2025-09
+274,CUST-0274,Company 0274,Media,United States,1,2025-09,2025-09-01,1,Monthly,779.0,98.0,Active,2025-09
+275,CUST-0275,Company 0275,Professional Services,United States,3,2025-09,2025-09-01,1,Annual,590.0,65.2,Churned,2025-09
+276,CUST-0276,Company 0276,Finance,Germany,2,2025-09,2025-09-01,1,Monthly,2819.0,82.4,Active,2025-09
+277,CUST-0277,Company 0277,Manufacturing,India,3,2025-10,2025-10-01,2,Monthly,1152.0,68.7,Churned,2025-10
+278,CUST-0278,Company 0278,Education,Germany,1,2025-10,2025-10-01,2,Annual,1045.0,95.4,Active,2025-10
+279,CUST-0279,Company 0279,Media,Canada,1,2025-10,2025-10-01,1,Monthly,845.0,42.7,Churned,2025-10
+280,CUST-0280,Company 0280,Professional Services,Australia,3,2025-10,2025-10-01,1,Monthly,692.0,51.9,Churned,2025-10
+281,CUST-0281,Company 0281,Healthcare,India,3,2025-10,2025-10-01,1,Monthly,553.0,47.6,Churned,2025-10
+282,CUST-0282,Company 0282,Professional Services,Netherlands,1,2025-10,2025-10-01,1,Annual,689.0,63.9,Active,2025-10
+283,CUST-0283,Company 0283,Education,Nigeria,1,2025-10,2025-10-01,2,Annual,1472.0,60.9,Active,2025-10
+284,CUST-0284,Company 0284,Education,United States,1,2025-10,2025-10-01,2,Annual,1712.0,89.5,Active,2025-10
+285,CUST-0285,Company 0285,Finance,United States,4,2025-10,2025-10-01,3,Monthly,2112.0,75.1,Active,2025-10
+286,CUST-0286,Company 0286,Retail & E-commerce,United States,2,2025-10,2025-10-01,2,Annual,4175.0,38.1,Active,2025-10
+287,CUST-0287,Company 0287,Healthcare,United Kingdom,2,2025-10,2025-10-01,1,Monthly,2302.0,50.0,Churned,2025-10
+288,CUST-0288,Company 0288,Education,United States,1,2025-10,2025-10-01,1,Annual,841.0,83.4,Active,2025-10
+289,CUST-0289,Company 0289,Retail & E-commerce,,3,2025-10,2025-10-01,1,Monthly,560.0,42.6,Churned,2025-10
+290,CUST-0290,Company 0290,Retail & E-commerce,Nigeria,3,2025-10,2025-10-01,1,Annual,703.0,66.2,Active,2025-10
+291,CUST-0291,Company 0291,Manufacturing,United States,5,2025-10,2025-10-01,2,Monthly,4545.0,57.7,Active,2025-10
+292,CUST-0292,Company 0292,Media,Germany,5,2025-10,2025-10-01,2,Monthly,7418.0,57.3,Active,2025-10
+293,CUST-0293,Company 0293,Media,Canada,6,2025-10,2025-10-01,2,Monthly,8805.0,90.0,Churned,2025-10
+294,CUST-0294,Company 0294,Technology,United States,2,2025-10,2025-10-01,1,Monthly,2078.0,24.2,Churned,2025-10
+295,CUST-0295,Company 0295,Education,United States,4,2025-10,2025-10-01,2,Monthly,3666.0,85.0,Active,2025-10
+296,CUST-0296,Company 0296,Finance,United States,1,2025-10,2025-10-01,2,Monthly,1559.0,46.4,Active,2025-10
+297,CUST-0297,Company 0297,Technology,Canada,4,2025-10,2025-10-01,1,Annual,1331.0,89.0,Active,2025-10
+298,CUST-0298,Company 0298,Professional Services,United States,6,2025-10,2025-10-01,2,Monthly,7681.0,61.1,Churned,2025-10
+299,CUST-0299,Company 0299,Finance,Germany,3,2025-10,2025-10-01,1,Monthly,725.0,59.2,Churned,2025-10
+300,CUST-0300,Company 0300,Technology,United States,3,2025-10,2025-10-01,1,Annual,545.0,61.5,Active,2025-10
+301,CUST-0301,Company 0301,Retail & E-commerce,,2,2025-10,2025-10-01,1,Monthly,2230.0,79.7,Active,2025-10
+302,CUST-0302,Company 0302,Retail & E-commerce,Canada,4,2025-10,2025-10-01,2,Monthly,3016.0,92.5,Churned,2025-10
+303,CUST-0303,Company 0303,Professional Services,Canada,1,2025-10,2025-10-01,1,Monthly,1393.0,58.7,Churned,2025-10
+304,CUST-0304,Company 0304,Finance,United States,3,2025-10,2025-10-01,1,Monthly,657.0,80.7,Churned,2025-10
+305,CUST-0305,Company 0305,Finance,,5,2025-10,2025-10-01,2,Monthly,3783.0,96.5,Active,2025-10
+306,CUST-0306,Company 0306,Manufacturing,United States,5,2025-10,2025-10-01,3,Annual,6679.0,90.5,Active,2025-10
+307,CUST-0307,Company 0307,Technology,United States,2,2025-10,2025-10-01,1,Monthly,3157.0,53.5,Churned,2025-10
+308,CUST-0308,Company 0308,Manufacturing,India,2,2025-10,2025-10-01,1,Monthly,2556.0,49.4,Churned,2025-10
+309,CUST-0309,Company 0309,Finance,United Kingdom,2,2025-10,2025-10-01,2,Monthly,5729.0,49.5,Active,2025-10
+310,CUST-0310,Company 0310,Retail & E-commerce,United Kingdom,1,2025-10,2025-10-01,1,Annual,886.0,49.6,Active,2025-10
+311,CUST-0311,Company 0311,Education,United States,2,2025-10,2025-10-01,2,Monthly,3382.0,72.1,Active,2025-10
+312,CUST-0312,Company 0312,Healthcare,Nigeria,2,2025-11,2025-11-01,3,Annual,6922.0,54.2,Active,2025-11
+313,CUST-0313,Company 0313,Media,India,2,2025-11,2025-11-01,2,Annual,4998.0,83.5,Active,2025-11
+314,CUST-0314,Company 0314,Media,Netherlands,1,2025-11,2025-11-01,3,Monthly,1505.0,77.5,Active,2025-11
+315,CUST-0315,Company 0315,Media,United States,5,2025-11,2025-11-01,3,Annual,5299.0,55.0,Active,2025-11
+316,CUST-0316,Company 0316,Education,Australia,3,2025-11,2025-11-01,1,Annual,578.0,41.7,Churned,2025-11
+317,CUST-0317,Company 0317,Finance,Germany,3,2025-11,2025-11-01,1,Monthly,608.0,20.1,Churned,2025-11
+318,CUST-0318,Company 0318,Finance,United States,3,2025-11,2025-11-01,2,Annual,907.0,32.5,Churned,2025-11
+319,CUST-0319,Company 0319,Healthcare,United States,4,2025-11,2025-11-01,2,Annual,1488.0,38.2,Active,2025-11
+320,CUST-0320,Company 0320,Finance,India,4,2025-11,2025-11-01,1,Monthly,1546.0,60.9,Active,2025-11
+321,CUST-0321,Company 0321,Finance,Germany,3,2025-11,2025-11-01,1,Monthly,745.0,33.7,Churned,2025-11
+322,CUST-0322,Company 0322,Media,United States,2,2025-11,2025-11-01,3,Monthly,3666.0,37.9,Churned,2025-11
+323,CUST-0323,Company 0323,Technology,Australia,2,2025-11,2025-11-01,2,Monthly,4308.0,71.4,Active,2025-11
+324,CUST-0324,Company 0324,Media,United Kingdom,4,2025-11,2025-11-01,2,Monthly,1438.0,51.6,Churned,2025-11
+325,CUST-0325,Company 0325,Finance,United States,2,2025-11,2025-11-01,2,Monthly,3384.0,72.0,Churned,2025-11
+326,CUST-0326,Company 0326,Finance,India,1,2025-11,2025-11-01,1,Monthly,753.0,43.2,Churned,2025-11
+327,CUST-0327,Company 0327,Education,United Kingdom,6,2025-11,2025-11-01,2,Annual,11784.0,88.9,Active,2025-11
+328,CUST-0328,Company 0328,Technology,United Kingdom,3,2025-11,2025-11-01,1,Monthly,465.0,37.7,Churned,2025-11
+329,CUST-0329,Company 0329,Manufacturing,United States,2,2025-11,2025-11-01,1,Annual,1971.0,25.5,Churned,2025-11
+330,CUST-0330,Company 0330,Manufacturing,United States,5,2025-11,2025-11-01,3,Monthly,9137.0,55.8,Active,2025-11
+331,CUST-0331,Company 0331,Technology,United States,3,2025-11,2025-11-01,1,Annual,608.0,16.2,Churned,2025-11
+332,CUST-0332,Company 0332,,United Kingdom,3,2025-11,2025-11-01,1,Monthly,941.0,69.4,Active,2025-11
+333,CUST-0333,Company 0333,Technology,United States,1,2025-11,2025-11-01,1,Annual,1270.0,57.0,Churned,2025-11
+334,CUST-0334,Company 0334,Finance,United States,1,2025-11,2025-11-01,2,Annual,1338.0,62.8,Active,2025-11
+335,CUST-0335,Company 0335,,United States,4,2025-11,2025-11-01,3,Annual,3901.0,77.3,Churned,2025-11
+336,CUST-0336,Company 0336,Media,Canada,3,2025-11,2025-11-01,1,Monthly,767.0,36.1,Churned,2025-11
+337,CUST-0337,Company 0337,Manufacturing,Germany,1,2025-11,2025-11-01,1,Monthly,637.0,73.0,Active,2025-11
+338,CUST-0338,Company 0338,Education,Germany,1,2025-11,2025-11-01,2,Annual,1471.0,52.9,Active,2025-11
+339,CUST-0339,Company 0339,,United States,2,2025-11,2025-11-01,2,Monthly,4262.0,58.5,Active,2025-11
+340,CUST-0340,Company 0340,Technology,United States,3,2025-11,2025-11-01,1,Monthly,674.0,58.7,Churned,2025-11
+341,CUST-0341,Company 0341,Finance,United States,6,2025-11,2025-11-01,3,Annual,10973.0,83.0,Churned,2025-11
+342,CUST-0342,Company 0342,Healthcare,Australia,3,2025-11,2025-11-01,1,Monthly,671.0,82.6,Churned,2025-11
+343,CUST-0343,Company 0343,Education,,2,2025-11,2025-11-01,3,Monthly,4993.0,26.7,Active,2025-11
+344,CUST-0344,Company 0344,Manufacturing,Canada,3,2025-11,2025-11-01,2,Monthly,1454.0,56.7,Active,2025-11
+345,CUST-0345,Company 0345,Education,Netherlands,5,2025-11,2025-11-01,2,Annual,5374.0,32.2,Churned,2025-11
+346,CUST-0346,Company 0346,Healthcare,Canada,6,2025-11,2025-11-01,3,Annual,13650.0,38.0,Active,2025-11
+347,CUST-0347,Company 0347,Retail & E-commerce,Nigeria,2,2025-11,2025-11-01,2,Annual,3695.0,76.8,Active,2025-11
+348,CUST-0348,Company 0348,Technology,United Kingdom,3,2025-11,2025-11-01,1,Monthly,817.0,55.6,Churned,2025-11
+349,CUST-0349,Company 0349,Professional Services,United States,5,2025-12,2025-12-01,3,Annual,8471.0,78.4,Active,2025-12
+350,CUST-0350,Company 0350,Professional Services,India,2,2025-12,2025-12-01,1,Monthly,2134.0,42.2,Churned,2025-12
+351,CUST-0351,Company 0351,Retail & E-commerce,Canada,1,2025-12,2025-12-01,1,Annual,1204.0,72.6,Active,2025-12
+352,CUST-0352,Company 0352,Technology,United States,4,2025-12,2025-12-01,3,Monthly,1596.0,56.3,Active,2025-12
+353,CUST-0353,Company 0353,Professional Services,Nigeria,6,2025-12,2025-12-01,2,Monthly,10409.0,34.4,Active,2025-12
+354,CUST-0354,Company 0354,Finance,Germany,3,2025-12,2025-12-01,1,Monthly,383.0,45.8,Churned,2025-12
+355,CUST-0355,Company 0355,Technology,Canada,2,2025-12,2025-12-01,1,Monthly,2034.0,60.2,Churned,2025-12
+356,CUST-0356,Company 0356,Professional Services,Germany,3,2025-12,2025-12-01,2,Annual,1110.0,51.8,Active,2025-12
+357,CUST-0357,Company 0357,Retail & E-commerce,Germany,3,2025-12,2025-12-01,1,Monthly,890.0,69.6,Active,2025-12
+358,CUST-0358,Company 0358,Education,Germany,4,2025-12,2025-12-01,2,Monthly,1875.0,38.6,Churned,2025-12
+359,CUST-0359,Company 0359,Education,United States,3,2025-12,2025-12-01,1,Monthly,685.0,24.1,Churned,2025-12
+360,CUST-0360,Company 0360,Manufacturing,Germany,2,2025-12,2025-12-01,2,Monthly,3373.0,72.8,Active,2025-12
+361,CUST-0361,Company 0361,Media,Nigeria,1,2025-12,2025-12-01,2,Monthly,1540.0,60.8,Active,2025-12
+362,CUST-0362,Company 0362,Education,United Kingdom,2,2025-12,2025-12-01,2,Annual,4370.0,85.6,Active,2025-12
+363,CUST-0363,Company 0363,,United Kingdom,3,2025-12,2025-12-01,1,Monthly,686.0,29.7,Churned,2025-12
+364,CUST-0364,Company 0364,Professional Services,United States,4,2025-12,2025-12-01,1,Monthly,2404.0,67.7,Active,2025-12
+365,CUST-0365,Company 0365,Manufacturing,Australia,4,2025-12,2025-12-01,2,Monthly,1804.0,86.7,Active,2025-12
+366,CUST-0366,Company 0366,Media,Germany,4,2025-12,2025-12-01,1,Annual,1318.0,89.2,Active,2025-12
+367,CUST-0367,Company 0367,Technology,United States,4,2025-12,2025-12-01,2,Annual,1403.0,70.6,Active,2025-12
+368,CUST-0368,Company 0368,Professional Services,Canada,3,2025-12,2025-12-01,1,Annual,835.0,46.5,Churned,2025-12
+369,CUST-0369,Company 0369,Manufacturing,United States,1,2025-12,2025-12-01,2,Annual,1517.0,89.7,Active,2025-12
+370,CUST-0370,Company 0370,Professional Services,United States,2,2025-12,2025-12-01,1,Annual,3657.0,53.4,Churned,2025-12
+371,CUST-0371,Company 0371,Education,,1,2025-12,2025-12-01,1,Annual,646.0,71.6,Active,2025-12
+372,CUST-0372,Company 0372,Finance,United States,2,2025-12,2025-12-01,1,Monthly,1784.0,77.2,Active,2025-12
+373,CUST-0373,Company 0373,Retail & E-commerce,United States,3,2025-12,2025-12-01,1,Monthly,475.0,30.9,Churned,2025-12
+374,CUST-0374,Company 0374,Professional Services,Canada,2,2025-12,2025-12-01,1,Monthly,1619.0,67.4,Active,2025-12
+375,CUST-0375,Company 0375,Retail & E-commerce,Germany,5,2025-12,2025-12-01,2,Monthly,7030.0,85.8,Active,2025-12
+376,CUST-0376,Company 0376,Education,Canada,2,2025-12,2025-12-01,2,Annual,2431.0,50.9,Active,2025-12
+377,CUST-0377,Company 0377,Manufacturing,United States,3,2025-12,2025-12-01,1,Monthly,510.0,37.4,Churned,2025-12
+378,CUST-0378,Company 0378,Professional Services,United States,5,2025-12,2025-12-01,2,Monthly,7115.0,53.7,Active,2025-12
+379,CUST-0379,Company 0379,Media,United States,6,2025-12,2025-12-01,3,Monthly,11757.0,78.9,Active,2025-12
+380,CUST-0380,Company 0380,Manufacturing,United States,4,2025-12,2025-12-01,2,Annual,2241.0,57.5,Active,2025-12
+381,CUST-0381,Company 0381,Professional Services,United States,3,2025-12,2025-12-01,1,Annual,789.0,54.2,Churned,2025-12
+382,CUST-0382,Company 0382,Manufacturing,United States,3,2025-12,2025-12-01,2,Monthly,963.0,54.0,Active,2025-12
+383,CUST-0383,Company 0383,Professional Services,Canada,1,2025-12,2025-12-01,2,Monthly,1231.0,58.6,Active,2025-12
+384,CUST-0384,Company 0384,Manufacturing,India,2,2025-12,2025-12-01,2,Annual,2608.0,77.1,Active,2025-12
+385,CUST-0385,Company 0385,Finance,India,2,2025-12,2025-12-01,2,Monthly,3894.0,88.2,Active,2025-12
+386,CUST-0386,Company 0386,Professional Services,United States,4,2025-12,2025-12-01,3,Annual,2452.0,66.2,Active,2025-12
+387,CUST-0387,Company 0387,Retail & E-commerce,Canada,3,2026-01,2026-01-01,1,Monthly,935.0,43.5,Churned,2026-01
+388,CUST-0388,Company 0388,Education,Canada,1,2026-01,2026-01-01,1,Annual,1123.0,66.8,Active,2026-01
+389,CUST-0389,Company 0389,Education,Nigeria,3,2026-01,2026-01-01,1,Monthly,897.0,47.3,Active,2026-01
+390,CUST-0390,Company 0390,Technology,Germany,1,2026-01,2026-01-01,1,Monthly,770.0,12.7,Churned,2026-01
+391,CUST-0391,Company 0391,Education,Netherlands,1,2026-01,2026-01-01,2,Annual,1603.0,84.2,Active,2026-01
+392,CUST-0392,Company 0392,Media,Germany,4,2026-01,2026-01-01,1,Monthly,729.0,88.5,Active,2026-01
+393,CUST-0393,Company 0393,Education,Nigeria,6,2026-01,2026-01-01,3,Monthly,16696.0,52.1,Active,2026-01
+394,CUST-0394,Company 0394,Healthcare,Australia,4,2026-01,2026-01-01,2,Annual,3206.0,61.7,Active,2026-01
+395,CUST-0395,Company 0395,Retail & E-commerce,United States,5,2026-01,2026-01-01,2,Monthly,5024.0,81.4,Active,2026-01
+396,CUST-0396,Company 0396,Technology,United States,3,2026-01,2026-01-01,1,Monthly,507.0,39.2,Churned,2026-01
+397,CUST-0397,Company 0397,Education,,2,2026-01,2026-01-01,2,Monthly,2440.0,38.0,Churned,2026-01
+398,CUST-0398,Company 0398,Healthcare,Canada,2,2026-01,2026-01-01,1,Annual,2144.0,36.7,Active,2026-01
+399,CUST-0399,Company 0399,Professional Services,Australia,6,2026-01,2026-01-01,3,Monthly,18904.0,79.5,Active,2026-01
+400,CUST-0400,Company 0400,Technology,Netherlands,4,2026-01,2026-01-01,2,Annual,1650.0,98.0,Active,2026-01
+401,CUST-0401,Company 0401,Technology,Canada,6,2026-01,2026-01-01,3,Annual,15313.0,86.3,Active,2026-01
+402,CUST-0402,Company 0402,Retail & E-commerce,Germany,1,2026-01,2026-01-01,1,Monthly,841.0,70.9,Active,2026-01
+403,CUST-0403,Company 0403,Professional Services,Australia,3,2026-01,2026-01-01,1,Monthly,496.0,43.8,Active,2026-01
+404,CUST-0404,Company 0404,Finance,Germany,4,2026-01,2026-01-01,1,Monthly,1239.0,26.3,Active,2026-01
+405,CUST-0405,Company 0405,Technology,United Kingdom,2,2026-01,2026-01-01,1,Annual,2213.0,20.8,Active,2026-01
+406,CUST-0406,Company 0406,Finance,Canada,3,2026-01,2026-01-01,1,Monthly,896.0,36.8,Churned,2026-01
+407,CUST-0407,Company 0407,Healthcare,Canada,1,2026-01,2026-01-01,1,Monthly,1134.0,73.8,Active,2026-01
+408,CUST-0408,Company 0408,Technology,United States,1,2026-01,2026-01-01,1,Monthly,973.0,67.7,Active,2026-01
+409,CUST-0409,Company 0409,Technology,,3,2026-01,2026-01-01,1,Annual,1151.0,5.0,Churned,2026-01
+410,CUST-0410,Company 0410,Manufacturing,United States,4,2026-01,2026-01-01,2,Monthly,2752.0,60.2,Active,2026-01
+411,CUST-0411,Company 0411,Technology,United States,3,2026-01,2026-01-01,2,Annual,1292.0,51.9,Churned,2026-01
+412,CUST-0412,Company 0412,Finance,United States,3,2026-01,2026-01-01,1,Annual,819.0,60.4,Churned,2026-01
+413,CUST-0413,Company 0413,Technology,India,2,2026-01,2026-01-01,2,Annual,2787.0,52.4,Active,2026-01
+414,CUST-0414,Company 0414,Retail & E-commerce,Netherlands,6,2026-01,2026-01-01,3,Annual,12976.0,80.4,Churned,2026-01
+415,CUST-0415,Company 0415,Media,United Kingdom,1,2026-01,2026-01-01,2,Monthly,2064.0,50.2,Churned,2026-01
+416,CUST-0416,Company 0416,Media,United States,3,2026-01,2026-01-01,1,Annual,771.0,85.6,Churned,2026-01
+417,CUST-0417,Company 0417,Professional Services,United Kingdom,3,2026-01,2026-01-01,1,Annual,422.0,50.5,Active,2026-01
+418,CUST-0418,Company 0418,Healthcare,India,5,2026-01,2026-01-01,2,Annual,5333.0,41.1,Active,2026-01
+419,CUST-0419,Company 0419,,Australia,3,2026-01,2026-01-01,1,Annual,526.0,62.5,Active,2026-01
+420,CUST-0420,Company 0420,Healthcare,United States,4,2026-01,2026-01-01,3,Annual,2493.0,63.9,Active,2026-01
+421,CUST-0421,Company 0421,Professional Services,United States,2,2026-01,2026-01-01,1,Monthly,2606.0,98.0,Active,2026-01
+422,CUST-0422,Company 0422,Manufacturing,India,3,2026-01,2026-01-01,1,Monthly,443.0,28.6,Churned,2026-01
+423,CUST-0423,Company 0423,,Canada,4,2026-01,2026-01-01,2,Monthly,1594.0,77.9,Active,2026-01
+424,CUST-0424,Company 0424,Healthcare,UNITED KINGDOM,3,2026-01,2026-01-01,2,Annual,954.0,35.0,Churned,2026-01
+425,CUST-0425,Company 0425,Education,United States,4,2026-02,2026-02-01,3,Annual,1829.0,73.8,Active,2026-02
+426,CUST-0426,Company 0426,Finance,Canada,2,2026-02,2026-02-01,1,Monthly,1421.0,68.5,Churned,2026-02
+427,CUST-0427,Company 0427,Technology,Netherlands,2,2026-02,2026-02-01,1,Monthly,2166.0,62.9,Active,2026-02
+428,CUST-0428,Company 0428,Retail & E-commerce,United States,6,2026-02,2026-02-01,3,Annual,11675.0,63.9,Active,2026-02
+429,CUST-0429,Company 0429,Manufacturing,Netherlands,5,2026-02,2026-02-01,2,Annual,4778.0,46.6,Active,2026-02
+430,CUST-0430,Company 0430,Finance,United Kingdom,3,2026-02,2026-02-01,2,Monthly,1113.0,97.7,Churned,2026-02
+431,CUST-0431,Company 0431,Healthcare,Canada,4,2026-02,2026-02-01,2,Annual,2454.0,90.7,Active,2026-02
+432,CUST-0432,Company 0432,Education,,1,2026-02,2026-02-01,1,Annual,855.0,27.0,Active,2026-02
+433,CUST-0433,Company 0433,Media,United States,1,2026-02,2026-02-01,3,Annual,3105.0,45.5,Active,2026-02
+434,CUST-0434,Company 0434,Retail & E-commerce,United States,3,2026-02,2026-02-01,1,Monthly,857.0,47.0,Active,2026-02
+435,CUST-0435,Company 0435,Healthcare,United States,2,2026-02,2026-02-01,1,Monthly,1584.0,46.8,Churned,2026-02
+436,CUST-0436,Company 0436,Retail & E-commerce,United States,3,2026-02,2026-02-01,1,Monthly,964.0,58.5,Churned,2026-02
+437,CUST-0437,Company 0437,Technology,India,6,2026-02,2026-02-01,3,Annual,11600.0,66.3,Active,2026-02
+438,CUST-0438,Company 0438,,,2,2026-02,2026-02-01,2,Annual,3037.0,77.4,Churned,2026-02
+439,CUST-0439,Company 0439,Education,United States,3,2026-02,2026-02-01,1,Monthly,495.0,39.4,Churned,2026-02
+440,CUST-0440,Company 0440,Manufacturing,United States,5,2026-02,2026-02-01,3,Annual,7478.0,64.6,Active,2026-02
+441,CUST-0441,Company 0441,Media,United States,2,2026-02,2026-02-01,1,Monthly,3090.0,21.7,Churned,2026-02
+442,CUST-0442,Company 0442,Healthcare,United States,2,2026-02,2026-02-01,1,Monthly,2363.0,74.3,Churned,2026-02
+443,CUST-0443,Company 0443,Technology,Australia,1,2026-02,2026-02-01,1,Annual,668.0,79.5,Active,2026-02
+444,CUST-0444,Company 0444,Healthcare,United States,2,2026-02,2026-02-01,2,Monthly,4618.0,66.5,Active,2026-02
+445,CUST-0445,Company 0445,Healthcare,Netherlands,3,2026-02,2026-02-01,2,Annual,1519.0,29.5,Active,2026-02
+446,CUST-0446,Company 0446,Technology,United States,4,2026-02,2026-02-01,1,Monthly,924.0,84.0,Active,2026-02
+447,CUST-0447,Company 0447,Manufacturing,Germany,1,2026-02,2026-02-01,2,Annual,1776.0,93.3,Active,2026-02
+448,CUST-0448,Company 0448,Retail & E-commerce,United States,3,2026-02,2026-02-01,1,Annual,1123.0,55.2,Churned,2026-02
+449,CUST-0449,Company 0449,,United Kingdom,2,2026-02,2026-02-01,2,Annual,3821.0,80.0,Churned,2026-02
+450,CUST-0450,Company 0450,Manufacturing,Canada,1,2026-02,2026-02-01,1,Monthly,825.0,56.6,Churned,2026-02
+451,CUST-0451,Company 0451,Finance,United States,2,2026-02,2026-02-01,2,Annual,5439.0,88.3,Churned,2026-02
+452,CUST-0452,Company 0452,Media,United Kingdom,3,2026-02,2026-02-01,1,Monthly,625.0,44.0,Churned,2026-02
+453,CUST-0453,Company 0453,Professional Services,United States,3,2026-02,2026-02-01,1,Monthly,1051.0,32.1,Churned,2026-02
+454,CUST-0454,Company 0454,Professional Services,United States,2,2026-02,2026-02-01,2,Monthly,4685.0,67.8,Active,2026-02
+455,CUST-0455,Company 0455,Education,United States,2,2026-02,2026-02-01,2,Annual,3711.0,75.6,Churned,2026-02
+456,CUST-0456,Company 0456,Manufacturing,Canada,1,2026-02,2026-02-01,1,Annual,902.0,60.0,Active,2026-02
+457,CUST-0457,Company 0457,Retail & E-commerce,United Kingdom,4,2026-02,2026-02-01,3,Monthly,2908.0,71.3,Active,2026-02
+458,CUST-0458,Company 0458,Education,Netherlands,2,2026-02,2026-02-01,2,Monthly,3234.0,77.3,Active,2026-02
+459,CUST-0459,Company 0459,Manufacturing,Nigeria,1,2026-02,2026-02-01,1,Monthly,894.0,90.2,Churned,2026-02
+460,CUST-0460,Company 0460,Professional Services,,1,2026-02,2026-02-01,2,Monthly,1721.0,83.0,Active,2026-02
+461,CUST-0461,Company 0461,Media,United States,4,2026-02,2026-02-01,3,Annual,2865.0,66.4,Active,2026-02
+462,CUST-0462,Company 0462,Education,Canada,1,2026-02,2026-02-01,2,Monthly,1263.0,42.6,Active,2026-02
+463,CUST-0463,Company 0463,Retail & E-commerce,United States,3,2026-02,2026-02-01,1,Monthly,891.0,43.7,Churned,2026-02
+464,CUST-0464,Company 0464,Finance,Germany,3,2026-03,2026-03-01,1,Monthly,647.0,15.8,Churned,2026-03
+465,CUST-0465,Company 0465,Finance,Australia,6,2026-03,2026-03-01,3,Annual,17794.0,55.6,Active,2026-03
+466,CUST-0466,Company 0466,,United Kingdom,1,2026-03,2026-03-01,2,Annual,1272.0,72.1,Active,2026-03
+467,CUST-0467,Company 0467,Healthcare,United States,1,2026-03,2026-03-01,1,Annual,1061.0,91.4,Active,2026-03
+468,CUST-0468,Company 0468,Manufacturing,United States,3,2026-03,2026-03-01,1,Monthly,590.0,44.3,Churned,2026-03
+469,CUST-0469,Company 0469,Retail & E-commerce,United States,1,2026-03,2026-03-01,3,Annual,1744.0,37.0,Churned,2026-03
+470,CUST-0470,Company 0470,Media,Canada,5,2026-03,2026-03-01,2,Annual,3613.0,92.7,Active,2026-03
+471,CUST-0471,Company 0471,Education,United States,3,2026-03,2026-03-01,2,Annual,1708.0,38.2,Churned,2026-03
+472,CUST-0472,Company 0472,Manufacturing,Canada,4,2026-03,2026-03-01,2,Annual,1792.0,53.8,Active,2026-03
+473,CUST-0473,Company 0473,Education,United Kingdom,4,2026-03,2026-03-01,2,Monthly,2268.0,56.7,Active,2026-03
+474,CUST-0474,Company 0474,Healthcare,Australia,2,2026-03,2026-03-01,1,Monthly,1985.0,52.8,Active,2026-03
+475,CUST-0475,Company 0475,Healthcare,Canada,1,2026-03,2026-03-01,2,Monthly,1915.0,43.5,Active,2026-03
+476,CUST-0476,Company 0476,Media,United Kingdom,2,2026-03,2026-03-01,2,Monthly,2638.0,66.5,Active,2026-03
+477,CUST-0477,Company 0477,Finance,Australia,3,2026-03,2026-03-01,1,Monthly,628.0,82.9,Active,2026-03
+478,CUST-0478,Company 0478,Manufacturing,Nigeria,1,2026-03,2026-03-01,3,Monthly,2324.0,75.5,Active,2026-03
+479,CUST-0479,Company 0479,Finance,United Kingdom,1,2026-03,2026-03-01,1,Monthly,700.0,77.9,Churned,2026-03
+480,CUST-0480,Company 0480,Professional Services,United States,3,2026-03,2026-03-01,2,Annual,1011.0,93.1,Active,2026-03
+481,CUST-0481,Company 0481,Healthcare,Australia,2,2026-03,2026-03-01,1,Monthly,2832.0,52.6,Active,2026-03
+482,CUST-0482,Company 0482,,United States,6,2026-03,2026-03-01,3,Annual,14632.0,59.1,Active,2026-03
+483,CUST-0483,Company 0483,Professional Services,Australia,2,2026-03,2026-03-01,2,Monthly,3558.0,60.3,Active,2026-03
+484,CUST-0484,Company 0484,Professional Services,United Kingdom,1,2026-03,2026-03-01,1,Monthly,1070.0,18.8,Churned,2026-03
+485,CUST-0485,Company 0485,Retail & E-commerce,India,1,2026-03,2026-03-01,1,Annual,937.0,97.1,Active,2026-03
+486,CUST-0486,Company 0486,Manufacturing,Nigeria,4,2026-03,2026-03-01,1,Annual,873.0,88.4,Active,2026-03
+487,CUST-0487,Company 0487,Professional Services,India,3,2026-03,2026-03-01,1,Monthly,436.0,56.5,Active,2026-03
+488,CUST-0488,Company 0488,Technology,United States,6,2026-03,2026-03-01,3,Annual,9594.0,50.5,Active,2026-03
+489,CUST-0489,Company 0489,Healthcare,Australia,3,2026-03,2026-03-01,1,Monthly,707.0,33.3,Churned,2026-03
+490,CUST-0490,Company 0490,Media,United States,3,2026-03,2026-03-01,2,Monthly,1088.0,39.8,Churned,2026-03
+491,CUST-0491,Company 0491,Healthcare,United States,1,2026-03,2026-03-01,1,Annual,769.0,71.3,Active,2026-03
+492,CUST-0492,Company 0492,Manufacturing,India,2,2026-03,2026-03-01,2,Annual,5249.0,63.8,Churned,2026-03
+493,CUST-0493,Company 0493,Education,United States,5,2026-03,2026-03-01,3,Annual,7773.0,78.2,Active,2026-03
+494,CUST-0494,Company 0494,,United States,2,2026-03,2026-03-01,2,Monthly,3141.0,38.6,Churned,2026-03
+495,CUST-0495,Company 0495,Manufacturing,United Kingdom,3,2026-03,2026-03-01,1,Monthly,491.0,43.1,Churned,2026-03
+496,CUST-0496,Company 0496,Professional Services,United States,4,2026-03,2026-03-01,2,Annual,1165.0,60.6,Active,2026-03
+497,CUST-0497,Company 0497,Education,Nigeria,2,2026-03,2026-03-01,2,Monthly,5284.0,70.6,Active,2026-03
+498,CUST-0498,Company 0498,Education,India,4,2026-03,2026-03-01,2,Annual,1729.0,27.5,Churned,2026-03
+499,CUST-0499,Company 0499,Education,United Kingdom,2,2026-03,2026-03-01,2,Monthly,2939.0,71.3,Churned,2026-03
+500,CUST-0500,Company 0500,Technology,United States,5,2026-03,2026-03-01,2,Monthly,5276.0,84.1,Active,2026-03
+501,CUST-0501,Company 0501,Finance,Canada,3,2026-03,2026-03-01,1,Monthly,929.0,81.0,Churned,2026-03
+502,CUST-0502,Company 0502,Finance,United Kingdom,3,2026-03,2026-03-01,1,Monthly,615.0,65.7,Churned,2026-03
+503,CUST-0503,Company 0503,Finance,United States,4,2026-03,2026-03-01,2,Monthly,1902.0,96.5,Active,2026-03
+504,CUST-0504,Company 0504,Finance,United States,2,2026-03,2026-03-01,1,Monthly,2002.0,62.5,Churned,2026-03
+505,CUST-0505,Company 0505,Education,,1,2026-03,2026-03-01,1,Annual,1232.0,37.2,Active,2026-03
+506,CUST-0506,Company 0506,Technology,United States,1,2026-04,2026-04-01,3,Monthly,2564.0,78.6,Churned,2026-04
+507,CUST-0507,Company 0507,Finance,United States,2,2026-04,2026-04-01,1,Monthly,1543.0,89.3,Active,2026-04
+508,CUST-0508,Company 0508,Retail & E-commerce,United States,3,2026-04,2026-04-01,2,Annual,1048.0,56.3,Churned,2026-04
+509,CUST-0509,Company 0509,Retail & E-commerce,United Kingdom,1,2026-04,2026-04-01,2,Monthly,1119.0,60.2,Active,2026-04
+510,CUST-0510,Company 0510,Retail & E-commerce,United Kingdom,4,2026-04,2026-04-01,2,Monthly,1033.0,56.9,Active,2026-04
+511,CUST-0511,Company 0511,Media,Canada,2,2026-04,2026-04-01,3,Annual,7385.0,75.0,Active,2026-04
+512,CUST-0512,Company 0512,Healthcare,United States,2,2026-04,2026-04-01,1,Monthly,2728.0,75.7,Active,2026-04
+513,CUST-0513,Company 0513,Education,United Kingdom,3,2026-04,2026-04-01,1,Annual,682.0,38.8,Active,2026-04
+514,CUST-0514,Company 0514,Media,United Kingdom,2,2026-04,2026-04-01,1,Annual,1993.0,34.1,Churned,2026-04
+515,CUST-0515,Company 0515,Manufacturing,Australia,1,2026-04,2026-04-01,2,Monthly,1353.0,51.6,Active,2026-04
+516,CUST-0516,Company 0516,Professional Services,United States,2,2026-04,2026-04-01,2,Monthly,3991.0,73.8,Active,2026-04
+517,CUST-0517,Company 0517,Healthcare,United States,4,2026-04,2026-04-01,1,Monthly,1055.0,83.9,Active,2026-04
+518,CUST-0518,Company 0518,Professional Services,Canada,2,2026-04,2026-04-01,1,Monthly,3049.0,70.5,Churned,2026-04
+519,CUST-0519,Company 0519,Technology,Canada,5,2026-04,2026-04-01,2,Annual,6177.0,38.3,Active,2026-04
+520,CUST-0520,Company 0520,Education,Canada,2,2026-04,2026-04-01,2,Annual,6343.0,75.7,Active,2026-04
+521,CUST-0521,Company 0521,Manufacturing,,2,2026-04,2026-04-01,1,Monthly,1886.0,82.5,Churned,2026-04
+522,CUST-0522,Company 0522,Healthcare,United States,3,2026-04,2026-04-01,1,Monthly,505.0,37.6,Churned,2026-04
+523,CUST-0523,Company 0523,Retail & E-commerce,Nigeria,3,2026-04,2026-04-01,1,Annual,395.0,84.5,Active,2026-04
+524,CUST-0524,Company 0524,Technology,United States,3,2026-04,2026-04-01,1,Annual,562.0,80.9,Churned,2026-04
+525,CUST-0525,Company 0525,Healthcare,United States,2,2026-04,2026-04-01,1,Annual,1940.0,72.2,Active,2026-04
+526,CUST-0526,Company 0526,Healthcare,Canada,1,2026-04,2026-04-01,2,Monthly,986.0,54.4,Active,2026-04
+527,CUST-0527,Company 0527,Manufacturing,Netherlands,4,2026-04,2026-04-01,3,Monthly,4048.0,86.9,Active,2026-04
+528,CUST-0528,Company 0528,Technology,Canada,4,2026-04,2026-04-01,2,Monthly,2224.0,80.2,Active,2026-04
+529,CUST-0529,Company 0529,Healthcare,Netherlands,5,2026-04,2026-04-01,3,Annual,3905.0,44.8,Active,2026-04
+530,CUST-0530,Company 0530,Retail & E-commerce,United States,1,2026-04,2026-04-01,1,Monthly,1009.0,64.3,Active,2026-04
+531,CUST-0531,Company 0531,Manufacturing,United Kingdom,4,2026-04,2026-04-01,2,Monthly,1502.0,80.5,Active,2026-04
+532,CUST-0532,Company 0532,Media,United States,1,2026-04,2026-04-01,2,Annual,1158.0,43.1,Active,2026-04
+533,CUST-0533,Company 0533,Technology,United States,5,2026-04,2026-04-01,3,Annual,11232.0,55.2,Active,2026-04
+534,CUST-0534,Company 0534,Media,United Kingdom,1,2026-04,2026-04-01,1,Monthly,542.0,85.8,Churned,2026-04
+535,CUST-0535,Company 0535,Professional Services,United States,4,2026-04,2026-04-01,3,Annual,2738.0,75.3,Active,2026-04
+536,CUST-0536,Company 0536,Media,Nigeria,4,2026-04,2026-04-01,3,Annual,2225.0,91.1,Active,2026-04
+537,CUST-0537,Company 0537,Healthcare,Australia,3,2026-04,2026-04-01,1,Monthly,587.0,68.4,Churned,2026-04
+538,CUST-0538,Company 0538,Technology,Germany,3,2026-04,2026-04-01,1,Monthly,832.0,42.4,Active,2026-04
+539,CUST-0539,Company 0539,Finance,,6,2026-04,2026-04-01,3,Annual,10192.0,49.4,Active,2026-04
+540,CUST-0540,Company 0540,Finance,Canada,1,2026-04,2026-04-01,2,Monthly,713.0,50.4,Churned,2026-04
+541,CUST-0541,Company 0541,Media,United States,1,2026-04,2026-04-01,2,Monthly,1590.0,65.2,Active,2026-04
+542,CUST-0542,Company 0542,Finance,Canada,4,2026-04,2026-04-01,1,Monthly,769.0,72.0,Active,2026-04
+543,CUST-0543,Company 0543,Finance,United States,2,2026-04,2026-04-01,1,Monthly,3369.0,92.0,Churned,2026-04
+544,CUST-0544,Company 0544,Professional Services,United States,1,2026-04,2026-04-01,1,Monthly,840.0,49.3,Churned,2026-04
+545,CUST-0545,Company 0545,Healthcare,India,2,2026-04,2026-04-01,1,Monthly,1131.0,61.8,Active,2026-04
+546,CUST-0546,Company 0546,Professional Services,India,3,2026-04,2026-04-01,2,Monthly,1129.0,41.5,Active,2026-04
+547,CUST-0547,Company 0547,,Canada,3,2026-04,2026-04-01,1,Monthly,622.0,83.9,Churned,2026-04
+548,CUST-0548,Company 0548,Finance,India,1,2026-04,2026-04-01,1,Monthly,956.0,59.9,Active,2026-04
+549,CUST-0549,Company 0549,Manufacturing,Netherlands,5,2026-04,2026-04-01,2,Annual,4479.0,62.7,Active,2026-04
+550,CUST-0550,Company 0550,Professional Services,Germany,1,2026-04,2026-04-01,2,Monthly,1806.0,59.7,Active,2026-04
+551,CUST-0551,Company 0551,Professional Services,Australia,2,2026-04,2026-04-01,1,Annual,2184.0,78.8,Active,2026-04
+552,CUST-0552,Company 0552,Media,United States,4,2026-05,2026-05-01,3,Annual,1675.0,70.4,Active,2026-05
+553,CUST-0553,Company 0553,Technology,United States,5,2026-05,2026-05-01,2,Monthly,7736.0,81.0,Active,2026-05
+554,CUST-0554,Company 0554,Manufacturing,United States,3,2026-05,2026-05-01,1,Monthly,721.0,60.5,Active,2026-05
+555,CUST-0555,Company 0555,Technology,Nigeria,1,2026-05,2026-05-01,1,Monthly,646.0,61.8,Active,2026-05
+556,CUST-0556,Company 0556,Education,Germany,3,2026-05,2026-05-01,1,Monthly,783.0,14.6,Churned,2026-05
+557,CUST-0557,Company 0557,Technology,India,5,2026-05,2026-05-01,2,Annual,6114.0,92.9,Active,2026-05
+558,CUST-0558,Company 0558,Manufacturing,United States,3,2026-05,2026-05-01,2,Monthly,1646.0,73.9,Active,2026-05
+559,CUST-0559,Company 0559,Technology,United States,2,2026-05,2026-05-01,1,Monthly,2136.0,33.7,Churned,2026-05
+560,CUST-0560,Company 0560,Technology,India,1,2026-05,2026-05-01,1,Annual,798.0,44.8,Active,2026-05
+561,CUST-0561,Company 0561,Professional Services,United Kingdom,1,2026-05,2026-05-01,2,Annual,1572.0,47.1,Active,2026-05
+562,CUST-0562,Company 0562,Professional Services,United Kingdom,1,2026-05,2026-05-01,1,Monthly,842.0,62.6,Active,2026-05
+563,CUST-0563,Company 0563,Media,India,5,2026-05,2026-05-01,3,Monthly,10801.0,91.4,Active,2026-05
+564,CUST-0564,Company 0564,Retail & E-commerce,United States,2,2026-05,2026-05-01,2,Monthly,2899.0,66.7,Churned,2026-05
+565,CUST-0565,Company 0565,Technology,Germany,3,2026-05,2026-05-01,1,Monthly,655.0,67.1,Churned,2026-05
+566,CUST-0566,Company 0566,Manufacturing,Nigeria,5,2026-05,2026-05-01,1,Monthly,4351.0,46.1,Active,2026-05
+567,CUST-0567,Company 0567,Finance,Australia,6,2026-05,2026-05-01,3,Annual,11472.0,98.0,Active,2026-05
+568,CUST-0568,Company 0568,Technology,United Kingdom,2,2026-05,2026-05-01,1,Annual,3125.0,44.2,Churned,2026-05
+569,CUST-0569,Company 0569,,United States,6,2026-05,2026-05-01,2,Monthly,7713.0,98.0,Churned,2026-05
+570,CUST-0570,Company 0570,Education,United States,2,2026-05,2026-05-01,2,Annual,4147.0,50.6,Churned,2026-05
+571,CUST-0571,Company 0571,Retail & E-commerce,Netherlands,1,2026-05,2026-05-01,1,Annual,926.0,70.4,Active,2026-05
+572,CUST-0572,Company 0572,Technology,United States,1,2026-05,2026-05-01,2,Monthly,1397.0,30.2,Active,2026-05
+573,CUST-0573,Company 0573,Media,Canada,3,2026-05,2026-05-01,1,Monthly,867.0,48.8,Active,2026-05
+574,CUST-0574,Company 0574,Education,United States,3,2026-05,2026-05-01,1,Annual,813.0,36.8,Churned,2026-05
+575,CUST-0575,Company 0575,Education,Australia,2,2026-05,2026-05-01,3,Annual,5210.0,30.7,Churned,2026-05
+576,CUST-0576,Company 0576,Technology,United States,1,2026-05,2026-05-01,1,Monthly,675.0,73.0,Active,2026-05
+577,CUST-0577,Company 0577,Healthcare,United Kingdom,1,2026-05,2026-05-01,1,Annual,784.0,98.0,Active,2026-05
+578,CUST-0578,Company 0578,Healthcare,United States,2,2026-05,2026-05-01,1,Annual,2774.0,77.0,Active,2026-05
+579,CUST-0579,Company 0579,Media,United Kingdom,4,2026-05,2026-05-01,1,Monthly,1136.0,72.1,Active,2026-05
+580,CUST-0580,Company 0580,Professional Services,United States,4,2026-05,2026-05-01,2,Monthly,1762.0,56.2,Churned,2026-05
+581,CUST-0581,Company 0581,Professional Services,India,1,2026-05,2026-05-01,1,Monthly,1321.0,51.6,Active,2026-05
+582,CUST-0582,Company 0582,Media,United States,6,2026-05,2026-05-01,2,Monthly,9815.0,79.7,Churned,2026-05
+583,CUST-0583,Company 0583,Finance,Nigeria,4,2026-05,2026-05-01,2,Monthly,1972.0,83.7,Active,2026-05
+584,CUST-0584,Company 0584,Professional Services,,1,2026-05,2026-05-01,2,Annual,2135.0,69.2,Active,2026-05
+585,CUST-0585,Company 0585,Retail & E-commerce,United States,2,2026-05,2026-05-01,3,Annual,4543.0,78.9,Active,2026-05
+586,CUST-0586,Company 0586,Technology,,5,2026-05,2026-05-01,3,Monthly,7446.0,96.4,Active,2026-05
+587,CUST-0587,Company 0587,Media,United Kingdom,1,2026-05,2026-05-01,2,Annual,1089.0,61.2,Active,2026-05
+588,CUST-0588,Company 0588,Education,United States,3,2026-05,2026-05-01,2,Monthly,1247.0,16.4,Active,2026-05
+589,CUST-0589,Company 0589,Education,United States,1,2026-05,2026-05-01,2,Annual,846.0,82.2,Active,2026-05
+590,CUST-0590,Company 0590,Manufacturing,India,3,2026-05,2026-05-01,1,Monthly,692.0,77.0,Active,2026-05
+591,CUST-0591,Company 0591,Media,India,2,2026-05,2026-05-01,1,Annual,2944.0,82.3,Active,2026-05
+592,CUST-0592,Company 0592,Manufacturing,United States,4,2026-05,2026-05-01,1,Monthly,1277.0,73.1,Active,2026-05
+593,CUST-0593,Company 0593,Professional Services,Germany,3,2026-05,2026-05-01,1,Annual,583.0,52.8,Active,2026-05
+594,CUST-0594,Company 0594,Education,United States,3,2026-05,2026-05-01,2,Annual,1613.0,30.5,Active,2026-05
+595,CUST-0595,Company 0595,Manufacturing,Netherlands,2,2026-05,2026-05-01,1,Monthly,3277.0,41.4,Active,2026-05
+596,CUST-0596,Company 0596,Media,United Kingdom,4,2026-06,2026-06-01,3,Annual,1927.0,43.7,Active,2026-06
+597,CUST-0597,Company 0597,Professional Services,Germany,1,2026-06,2026-06-01,2,Monthly,1201.0,47.4,Active,2026-06
+598,CUST-0598,Company 0598,Healthcare,India,3,2026-06,2026-06-01,1,Monthly,498.0,40.4,Active,2026-06
+599,CUST-0599,Company 0599,Manufacturing,Canada,1,2026-06,2026-06-01,3,Annual,1038.0,98.0,Active,2026-06
+600,CUST-0600,Company 0600,Media,United States,5,2026-06,2026-06-01,1,Monthly,4914.0,83.6,Active,2026-06
+601,CUST-0601,Company 0601,Retail & E-commerce,Canada,5,2026-06,2026-06-01,3,Monthly,6984.0,89.4,Active,2026-06
+602,CUST-0602,Company 0602,Technology,United Kingdom,3,2026-06,2026-06-01,1,Annual,738.0,40.4,Active,2026-06
+603,CUST-0603,Company 0603,Technology,United Kingdom,2,2026-06,2026-06-01,1,Monthly,1867.0,58.1,Active,2026-06
+604,CUST-0604,Company 0604,Professional Services,United States,4,2026-06,2026-06-01,1,Annual,927.0,75.3,Active,2026-06
+605,CUST-0605,Company 0605,Professional Services,United States,4,2026-06,2026-06-01,2,Annual,2498.0,86.9,Active,2026-06
+606,CUST-0606,Company 0606,Technology,Germany,2,2026-06,2026-06-01,3,Annual,3895.0,89.2,Active,2026-06
+607,CUST-0607,Company 0607,Education,United States,5,2026-06,2026-06-01,2,Monthly,4416.0,90.9,Active,2026-06
+608,CUST-0608,Company 0608,Healthcare,United States,2,2026-06,2026-06-01,1,Monthly,1710.0,74.8,Active,2026-06
+609,CUST-0609,Company 0609,Education,United States,3,2026-06,2026-06-01,1,Monthly,966.0,97.1,Churned,2026-06
+610,CUST-0610,Company 0610,Manufacturing,Canada,4,2026-06,2026-06-01,1,Monthly,1332.0,76.3,Active,2026-06
+611,CUST-0611,Company 0611,Education,United States,2,2026-06,2026-06-01,2,Annual,3669.0,15.1,Active,2026-06
+612,CUST-0612,Company 0612,Finance,United States,6,2026-06,2026-06-01,2,Annual,7559.0,46.1,Active,2026-06
+613,CUST-0613,Company 0613,Finance,Germany,3,2026-06,2026-06-01,1,Annual,762.0,36.8,Churned,2026-06
+614,CUST-0614,Company 0614,Media,United States,4,2026-06,2026-06-01,2,Monthly,2101.0,62.3,Active,2026-06
+615,CUST-0615,Company 0615,Professional Services,Australia,4,2026-06,2026-06-01,2,Monthly,2363.0,84.3,Churned,2026-06
+616,CUST-0616,Company 0616,Healthcare,United States,4,2026-06,2026-06-01,2,Monthly,1761.0,92.1,Active,2026-06
+617,CUST-0617,Company 0617,Manufacturing,United States,6,2026-06,2026-06-01,2,Monthly,9458.0,50.0,Churned,2026-06
+618,CUST-0618,Company 0618,Manufacturing,United States,1,2026-06,2026-06-01,2,Annual,2246.0,62.3,Churned,2026-06
+619,CUST-0619,Company 0619,Healthcare,United Kingdom,1,2026-06,2026-06-01,2,Annual,1213.0,33.9,Active,2026-06
+620,CUST-0620,Company 0620,Finance,,3,2026-06,2026-06-01,1,Annual,751.0,48.8,Churned,2026-06
+621,CUST-0621,Company 0621,Professional Services,Canada,2,2026-06,2026-06-01,2,Monthly,5897.0,71.9,Active,2026-06
+622,CUST-0622,Company 0622,Media,Germany,1,2026-06,2026-06-01,2,Annual,1500.0,77.4,Active,2026-06
+623,CUST-0623,Company 0623,,United States,4,2026-06,2026-06-01,3,Annual,2942.0,71.8,Active,2026-06
+624,CUST-0624,Company 0624,Manufacturing,Canada,2,2026-06,2026-06-01,3,Annual,5262.0,70.9,Active,2026-06
+625,CUST-0625,Company 0625,Professional Services,India,2,2026-06,2026-06-01,1,Annual,1516.0,67.0,Churned,2026-06
+626,CUST-0626,Company 0626,Healthcare,Canada,3,2026-06,2026-06-01,1,Monthly,688.0,21.9,Active,2026-06
+627,CUST-0627,Company 0627,Professional Services,Germany,3,2026-06,2026-06-01,2,Annual,1665.0,37.2,Churned,2026-06
+628,CUST-0628,Company 0628,Finance,Netherlands,1,2026-06,2026-06-01,3,Annual,1458.0,71.9,Active,2026-06
+629,CUST-0629,Company 0629,Manufacturing,Germany,3,2026-06,2026-06-01,1,Monthly,906.0,31.8,Churned,2026-06
+630,CUST-0630,Company 0630,Finance,United States,6,2026-06,2026-06-01,3,Annual,15684.0,61.0,Active,2026-06
+631,CUST-0631,Company 0631,Education,Australia,2,2026-06,2026-06-01,3,Monthly,4260.0,63.3,Active,2026-06
+632,CUST-0632,Company 0632,Technology,Australia,3,2026-06,2026-06-01,1,Monthly,536.0,71.1,Churned,2026-06
+633,CUST-0633,Company 0633,Finance,United States,3,2026-06,2026-06-01,1,Monthly,523.0,80.2,Active,2026-06
+634,CUST-0634,Company 0634,Education,United Kingdom,1,2026-06,2026-06-01,1,Monthly,638.0,67.5,Active,2026-06
+635,CUST-0635,Company 0635,Retail & E-commerce,United States,4,2026-06,2026-06-01,1,Monthly,969.0,81.2,Active,2026-06
+636,CUST-0636,Company 0636,Healthcare,United States,1,2026-06,2026-06-01,2,Annual,1829.0,69.9,Active,2026-06
+637,CUST-0637,Company 0637,Professional Services,United States,2,2026-06,2026-06-01,1,Annual,2523.0,52.5,Active,2026-06
+638,CUST-0638,Company 0638,Retail & E-commerce,Nigeria,4,2026-06,2026-06-01,1,Monthly,1596.0,66.7,Active,2026-06
+639,CUST-0639,Company 0639,Finance,United States,1,2026-06,2026-06-01,3,Annual,2541.0,75.1,Active,2026-06
+640,CUST-0640,Company 0640,Professional Services,United States,3,2026-06,2026-06-01,1,Monthly,484.0,63.1,Active,2026-06
+641,CUST-0641,Company 0641,Retail & E-commerce,Netherlands,3,2026-06,2026-06-01,1,Monthly,717.0,89.4,Churned,2026-06
+642,CUST-0642,Company 0642,Finance,United States,2,2026-07,2026-07-01,2,Monthly,3453.0,71.0,Active,2026-07
+643,CUST-0643,Company 0643,Media,United Kingdom,6,2026-07,2026-07-01,2,Monthly,7415.0,54.9,Active,2026-07
+644,CUST-0644,Company 0644,Finance,Canada,5,2026-07,2026-07-01,1,Monthly,3655.0,80.5,Active,2026-07
+645,CUST-0645,Company 0645,Finance,India,3,2026-07,2026-07-01,3,Annual,1433.0,65.2,Active,2026-07
+646,CUST-0646,Company 0646,Finance,United States,6,2026-07,2026-07-01,3,Annual,13142.0,49.0,Churned,2026-07
+647,CUST-0647,Company 0647,Retail & E-commerce,United States,1,2026-07,2026-07-01,1,Monthly,1167.0,73.4,Active,2026-07
+648,CUST-0648,Company 0648,Manufacturing,United States,5,2026-07,2026-07-01,3,Annual,6130.0,98.0,Active,2026-07
+649,CUST-0649,Company 0649,Education,India,1,2026-07,2026-07-01,2,Monthly,1288.0,94.0,Active,2026-07
+650,CUST-0650,Company 0650,Professional Services,Nigeria,1,2026-07,2026-07-01,1,Monthly,1306.0,56.9,Active,2026-07
+651,CUST-0651,Company 0651,Media,Australia,1,2026-07,2026-07-01,3,Annual,1417.0,50.7,Churned,2026-07
+652,CUST-0652,Company 0652,Retail & E-commerce,Germany,1,2026-07,2026-07-01,1,Monthly,1054.0,63.8,Active,2026-07
+653,CUST-0653,Company 0653,Finance,United Kingdom,1,2026-07,2026-07-01,3,Monthly,2322.0,57.6,Active,2026-07
+654,CUST-0654,Company 0654,Finance,United States,4,2026-07,2026-07-01,3,Monthly,2585.0,75.9,Active,2026-07
+655,CUST-0655,Company 0655,Technology,,2,2026-07,2026-07-01,2,Annual,2846.0,53.8,Active,2026-07
+656,CUST-0656,Company 0656,Retail & E-commerce,United Kingdom,3,2026-07,2026-07-01,1,Annual,956.0,75.6,Active,2026-07
+657,CUST-0657,Company 0657,,United Kingdom,2,2026-07,2026-07-01,2,Monthly,4722.0,76.3,Active,2026-07
+658,CUST-0658,Company 0658,Finance,United States,2,2026-07,2026-07-01,2,Monthly,3827.0,57.7,Active,2026-07
+659,CUST-0659,Company 0659,Retail & E-commerce,United States,1,2026-07,2026-07-01,2,Annual,1730.0,46.5,Churned,2026-07
+660,CUST-0660,Company 0660,Professional Services,Netherlands,4,2026-07,2026-07-01,2,Monthly,1492.0,92.5,Active,2026-07
+661,CUST-0661,Company 0661,Media,Germany,3,2026-07,2026-07-01,1,Annual,905.0,22.7,Active,2026-07
+662,CUST-0662,Company 0662,Technology,Germany,5,2026-07,2026-07-01,3,Annual,8330.0,51.6,Active,2026-07
+663,CUST-0663,Company 0663,Media,Germany,1,2026-07,2026-07-01,3,Annual,1991.0,61.8,Active,2026-07
+664,CUST-0664,Company 0664,Retail & E-commerce,United States,1,2026-07,2026-07-01,2,Annual,977.0,29.9,Active,2026-07
+665,CUST-0665,Company 0665,Retail & E-commerce,Canada,5,2026-07,2026-07-01,2,Monthly,4150.0,51.4,Active,2026-07
+666,CUST-0666,Company 0666,Retail & E-commerce,Australia,1,2026-07,2026-07-01,2,Monthly,1707.0,20.9,Active,2026-07
+667,CUST-0667,Company 0667,Finance,United States,3,2026-07,2026-07-01,1,Annual,721.0,62.8,Active,2026-07
+668,CUST-0668,Company 0668,Technology,India,1,2026-07,2026-07-01,3,Annual,1676.0,73.6,Active,2026-07
+669,CUST-0669,Company 0669,Retail & E-commerce,United Kingdom,6,2026-07,2026-07-01,2,Monthly,13216.0,54.4,Active,2026-07
+670,CUST-0670,Company 0670,Professional Services,United States,2,2026-07,2026-07-01,1,Monthly,2958.0,50.1,Active,2026-07
+671,CUST-0671,Company 0671,Finance,United Kingdom,1,2026-07,2026-07-01,3,Annual,1672.0,70.8,Active,2026-07
+672,CUST-0672,Company 0672,Media,United Kingdom,6,2026-07,2026-07-01,2,Monthly,14464.0,52.4,Active,2026-07
+673,CUST-0673,Company 0673,Professional Services,United States,5,2026-07,2026-07-01,3,Annual,5727.0,94.4,Active,2026-07
+674,CUST-0674,Company 0674,Professional Services,,1,2026-07,2026-07-01,1,Annual,783.0,68.1,Active,2026-07
+675,CUST-0675,Company 0675,Manufacturing,Canada,1,2026-07,2026-07-01,2,Annual,1824.0,55.5,Active,2026-07
+676,CUST-0676,Company 0676,Education,United States,5,2026-07,2026-07-01,2,Monthly,7250.0,98.0,Active,2026-07
+677,CUST-0677,Company 0677,,India,2,2026-07,2026-07-01,2,Monthly,3985.0,46.7,Active,2026-07
+678,CUST-0678,Company 0678,Technology,Canada,6,2026-07,2026-07-01,2,Annual,7588.0,77.6,Active,2026-07
+679,CUST-0679,Company 0679,Finance,India,4,2026-07,2026-07-01,1,Annual,1125.0,62.6,Active,2026-07
+680,CUST-0680,Company 0680,Manufacturing,United States,4,2026-07,2026-07-01,1,Monthly,957.0,82.1,Active,2026-07
+681,CUST-0681,Company 0681,,United Kingdom,3,2026-07,2026-07-01,2,Annual,917.0,45.2,Active,2026-07
+682,CUST-0682,Company 0682,Media,United States,1,2026-07,2026-07-01,2,Annual,1284.0,91.6,Churned,2026-07
+683,CUST-0683,Company 0683,Finance,,4,2026-07,2026-07-01,2,Monthly,1762.0,75.5,Active,2026-07
+684,CUST-0684,Company 0684,Professional Services,Australia,2,2026-07,2026-07-01,1,Annual,2221.0,52.6,Active,2026-07
+685,CUST-0685,Company 0685,Education,United Kingdom,2,2026-07,2026-07-01,3,Annual,5830.0,41.3,Active,2026-07
+686,CUST-0686,Company 0686,Education,United States,2,2026-07,2026-07-01,2,Monthly,1944.0,68.5,Churned,2026-07
+687,CUST-0687,Company 0687,Retail & E-commerce,Australia,1,2026-07,2026-07-01,3,Annual,2270.0,59.8,Active,2026-07
+688,CUST-0688,Company 0688,Technology,Germany,2,2026-08,2026-08-01,2,Annual,3781.0,52.9,Churned,2026-08
+689,CUST-0689,Company 0689,Media,Australia,1,2026-08,2026-08-01,1,Monthly,1076.0,53.8,Churned,2026-08
+690,CUST-0690,Company 0690,Media,India,3,2026-08,2026-08-01,1,Monthly,426.0,53.3,Active,2026-08
+691,CUST-0691,Company 0691,Media,United States,2,2026-08,2026-08-01,1,Monthly,1790.0,30.9,Active,2026-08
+692,CUST-0692,Company 0692,Media,Germany,5,2026-08,2026-08-01,1,Monthly,4035.0,74.3,Active,2026-08
+693,CUST-0693,Company 0693,Technology,United States,4,2026-08,2026-08-01,3,Annual,2333.0,53.5,Active,2026-08
+694,CUST-0694,Company 0694,Healthcare,Australia,2,2026-08,2026-08-01,3,Annual,6767.0,7.3,Active,2026-08
+695,CUST-0695,Company 0695,Technology,United States,1,2026-08,2026-08-01,1,Annual,1152.0,68.1,Active,2026-08
+696,CUST-0696,Company 0696,Retail & E-commerce,United States,5,2026-08,2026-08-01,2,Annual,4678.0,98.0,Active,2026-08
+697,CUST-0697,Company 0697,Retail & E-commerce,Canada,1,2026-08,2026-08-01,2,Monthly,1414.0,27.9,Active,2026-08
+698,CUST-0698,Company 0698,Professional Services,Netherlands,3,2026-08,2026-08-01,2,Annual,1030.0,53.4,Active,2026-08
+699,CUST-0699,Company 0699,Manufacturing,Australia,1,2026-08,2026-08-01,1,Annual,763.0,83.9,Active,2026-08
+700,CUST-0700,Company 0700,Technology,United Kingdom,4,2026-08,2026-08-01,2,Monthly,1551.0,47.4,Active,2026-08
+701,CUST-0701,Company 0701,Finance,Nigeria,2,2026-08,2026-08-01,1,Monthly,1683.0,43.7,Churned,2026-08
+702,CUST-0702,Company 0702,Education,Canada,5,2026-08,2026-08-01,3,Monthly,5403.0,70.1,Active,2026-08
+703,CUST-0703,Company 0703,Retail & E-commerce,United Kingdom,5,2026-08,2026-08-01,3,Annual,9984.0,66.6,Active,2026-08
+704,CUST-0704,Company 0704,Manufacturing,United Kingdom,4,2026-08,2026-08-01,1,Monthly,1145.0,59.7,Active,2026-08
+705,CUST-0705,Company 0705,Manufacturing,Australia,4,2026-08,2026-08-01,1,Monthly,1169.0,81.5,Active,2026-08
+706,CUST-0706,Company 0706,Media,United Kingdom,5,2026-08,2026-08-01,3,Annual,10970.0,79.6,Active,2026-08
+707,CUST-0707,Company 0707,Retail & E-commerce,United States,6,2026-08,2026-08-01,2,Monthly,7156.0,61.1,Active,2026-08
+708,CUST-0708,Company 0708,Healthcare,United States,1,2026-08,2026-08-01,2,Annual,1419.0,97.8,Active,2026-08
+709,CUST-0709,Company 0709,Media,United States,1,2026-08,2026-08-01,2,Monthly,1088.0,49.2,Active,2026-08
+710,CUST-0710,Company 0710,Retail & E-commerce,United States,3,2026-08,2026-08-01,1,Annual,661.0,37.8,Active,2026-08
+711,CUST-0711,Company 0711,Technology,United Kingdom,1,2026-08,2026-08-01,1,Monthly,986.0,51.1,Churned,2026-08
+712,CUST-0712,Company 0712,Professional Services,Canada,1,2026-08,2026-08-01,2,Annual,1301.0,39.2,Active,2026-08
+713,CUST-0713,Company 0713,Manufacturing,United Kingdom,2,2026-08,2026-08-01,1,Annual,2863.0,56.3,Active,2026-08
+714,CUST-0714,Company 0714,Technology,United States,4,2026-08,2026-08-01,2,Annual,1581.0,78.1,Active,2026-08
+715,CUST-0715,Company 0715,Media,United Kingdom,3,2026-08,2026-08-01,1,Monthly,572.0,80.1,Active,2026-08
+716,CUST-0716,Company 0716,Technology,Australia,4,2026-08,2026-08-01,2,Monthly,2681.0,89.6,Active,2026-08
+717,CUST-0717,Company 0717,Retail & E-commerce,United States,3,2026-08,2026-08-01,2,Annual,912.0,60.9,Active,2026-08
+718,CUST-0718,Company 0718,Manufacturing,Canada,3,2026-08,2026-08-01,2,Annual,1206.0,62.4,Active,2026-08
+719,CUST-0719,Company 0719,Education,Nigeria,5,2026-08,2026-08-01,2,Monthly,6499.0,98.0,Churned,2026-08
+720,CUST-0720,Company 0720,Finance,Canada,5,2026-08,2026-08-01,3,Annual,6456.0,67.7,Active,2026-08
+721,CUST-0721,Company 0721,Technology,United Kingdom,1,2026-08,2026-08-01,1,Monthly,1086.0,58.7,Active,2026-08
+722,CUST-0722,Company 0722,Healthcare,United States,3,2026-08,2026-08-01,2,Monthly,829.0,75.3,Active,2026-08
+723,CUST-0723,Company 0723,Manufacturing,Netherlands,1,2026-08,2026-08-01,1,Monthly,789.0,28.6,Active,2026-08
+724,CUST-0724,Company 0724,Finance,Germany,2,2026-08,2026-08-01,1,Monthly,2767.0,61.6,Active,2026-08
+725,CUST-0725,Company 0725,Education,United Kingdom,3,2026-08,2026-08-01,1,Monthly,482.0,43.8,Churned,2026-08
+726,CUST-0726,Company 0726,Finance,United States,3,2026-08,2026-08-01,1,Monthly,860.0,83.6,Active,2026-08
+727,CUST-0727,Company 0727,Professional Services,United Kingdom,1,2026-08,2026-08-01,1,Annual,751.0,39.5,Churned,2026-08
+728,CUST-0728,Company 0728,Professional Services,United States,1,2026-08,2026-08-01,2,Annual,1256.0,35.4,Active,2026-08
+729,CUST-0729,Company 0729,Professional Services,United States,1,2026-08,2026-08-01,1,Monthly,988.0,50.2,Active,2026-08
+730,CUST-0730,Company 0730,Professional Services,United States,3,2026-08,2026-08-01,1,Annual,629.0,43.6,Churned,2026-08
+731,CUST-0731,Company 0731,Healthcare,Nigeria,4,2026-08,2026-08-01,3,Annual,2945.0,64.0,Active,2026-08
+732,CUST-0732,Company 0732,Retail & E-commerce,United States,6,2026-08,2026-08-01,3,Annual,13758.0,98.0,Active,2026-08
+733,CUST-0733,Company 0733,Retail & E-commerce,United States,2,2026-08,2026-08-01,1,Monthly,3356.0,98.0,Churned,2026-08
+734,CUST-0734,Company 0734,Retail & E-commerce,India,1,2026-08,2026-08-01,1,Monthly,924.0,68.1,Active,2026-08
+735,CUST-0735,Company 0735,Media,United States,5,2026-08,2026-08-01,3,Annual,6313.0,56.1,Active,2026-08
+736,CUST-0736,Company 0736,Education,United States,1,2026-08,2026-08-01,2,Monthly,1152.0,47.8,Active,2026-08
+737,CUST-0737,Company 0737,Media,United States,3,2026-09,2026-09-01,1,Monthly,655.0,37.8,Active,2026-09
+738,CUST-0738,Company 0738,Technology,Germany,3,2026-09,2026-09-01,1,Monthly,1011.0,20.7,Active,2026-09
+739,CUST-0739,Company 0739,Retail & E-commerce,Canada,6,2026-09,2026-09-01,3,Monthly,11416.0,98.0,Active,2026-09
+740,CUST-0740,Company 0740,Retail & E-commerce,Canada,4,2026-09,2026-09-01,1,Monthly,1057.0,51.0,Active,2026-09
+741,CUST-0741,Company 0741,Retail & E-commerce,United Kingdom,1,2026-09,2026-09-01,1,Monthly,1311.0,57.3,Churned,2026-09
+742,CUST-0742,Company 0742,Retail & E-commerce,Australia,1,2026-09,2026-09-01,1,Monthly,851.0,25.3,Churned,2026-09
+743,CUST-0743,Company 0743,Technology,Canada,1,2026-09,2026-09-01,1,Monthly,809.0,64.8,Active,2026-09
+744,CUST-0744,Company 0744,Healthcare,United States,3,2026-09,2026-09-01,1,Monthly,591.0,61.6,Active,2026-09
+745,CUST-0745,Company 0745,Manufacturing,India,4,2026-09,2026-09-01,2,Annual,1984.0,59.6,Active,2026-09
+746,CUST-0746,Company 0746,Finance,Germany,1,2026-09,2026-09-01,1,Monthly,892.0,25.2,Active,2026-09
+747,CUST-0747,Company 0747,Education,United States,2,2026-09,2026-09-01,1,Monthly,2549.0,95.2,Active,2026-09
+748,CUST-0748,Company 0748,Finance,Germany,5,2026-09,2026-09-01,3,Monthly,9991.0,90.2,Active,2026-09
+749,CUST-0749,Company 0749,Education,United States,1,2026-09,2026-09-01,2,Monthly,1306.0,74.3,Active,2026-09
+750,CUST-0750,Company 0750,Retail & E-commerce,United Kingdom,5,2026-09,2026-09-01,1,Monthly,3748.0,72.1,Active,2026-09
+751,CUST-0751,Company 0751,Retail & E-commerce,United States,5,2026-09,2026-09-01,3,Annual,7854.0,40.1,Active,2026-09
+752,CUST-0752,Company 0752,Technology,United States,1,2026-09,2026-09-01,1,Monthly,1110.0,19.3,Active,2026-09
+753,CUST-0753,Company 0753,Professional Services,,2,2026-09,2026-09-01,1,Monthly,2313.0,98.0,Active,2026-09
+754,CUST-0754,Company 0754,Retail & E-commerce,United States,3,2026-09,2026-09-01,2,Annual,1500.0,53.8,Churned,2026-09
+755,CUST-0755,Company 0755,Healthcare,Nigeria,1,2026-09,2026-09-01,2,Annual,1194.0,59.5,Active,2026-09
+756,CUST-0756,Company 0756,Manufacturing,Germany,3,2026-09,2026-09-01,1,Annual,486.0,34.6,Churned,2026-09
+757,CUST-0757,Company 0757,Professional Services,United Kingdom,2,2026-09,2026-09-01,1,Annual,2976.0,59.0,Active,2026-09
+758,CUST-0758,Company 0758,Manufacturing,Netherlands,1,2026-09,2026-09-01,1,Monthly,870.0,53.2,Churned,2026-09
+759,CUST-0759,Company 0759,Manufacturing,United States,3,2026-09,2026-09-01,3,Monthly,1661.0,30.7,Active,2026-09
+760,CUST-0760,Company 0760,Education,United States,6,2026-09,2026-09-01,3,Monthly,13717.0,42.7,Active,2026-09
+761,CUST-0761,Company 0761,Media,Germany,5,2026-09,2026-09-01,3,Annual,5922.0,65.6,Active,2026-09
+762,CUST-0762,Company 0762,Manufacturing,United States,2,2026-09,2026-09-01,1,Monthly,2013.0,51.6,Churned,2026-09
+763,CUST-0763,Company 0763,Technology,Canada,1,2026-09,2026-09-01,2,Annual,1575.0,76.8,Active,2026-09
+764,CUST-0764,Company 0764,Professional Services,United Kingdom,1,2026-09,2026-09-01,1,Annual,1300.0,75.8,Active,2026-09
+765,CUST-0765,Company 0765,Professional Services,United States,6,2026-09,2026-09-01,2,Monthly,10153.0,39.6,Active,2026-09
+766,CUST-0766,Company 0766,Education,,2,2026-09,2026-09-01,1,Monthly,2281.0,58.1,Churned,2026-09
+767,CUST-0767,Company 0767,Technology,Nigeria,1,2026-09,2026-09-01,1,Annual,611.0,56.7,Active,2026-09
+768,CUST-0768,Company 0768,Retail & E-commerce,United States,3,2026-09,2026-09-01,1,Monthly,731.0,62.6,Churned,2026-09
+769,CUST-0769,Company 0769,Technology,Germany,2,2026-09,2026-09-01,3,Monthly,4642.0,64.4,Active,2026-09
+770,CUST-0770,Company 0770,Finance,United Kingdom,4,2026-09,2026-09-01,3,Annual,2890.0,93.2,Active,2026-09
+771,CUST-0771,Company 0771,Professional Services,United States,2,2026-09,2026-09-01,1,Monthly,2488.0,88.7,Active,2026-09
+772,CUST-0772,Company 0772,Technology,United States,3,2026-09,2026-09-01,2,Annual,1892.0,53.5,Active,2026-09
+773,CUST-0773,Company 0773,Retail & E-commerce,India,2,2026-09,2026-09-01,2,Monthly,4629.0,85.1,Active,2026-09
+774,CUST-0774,Company 0774,Technology,Netherlands,3,2026-09,2026-09-01,1,Monthly,755.0,95.0,Active,2026-09
+775,CUST-0775,Company 0775,Media,India,3,2026-09,2026-09-01,2,Annual,747.0,45.1,Active,2026-09
+776,CUST-0776,Company 0776,Professional Services,United States,4,2026-09,2026-09-01,3,Annual,2530.0,81.3,Active,2026-09
+777,CUST-0777,Company 0777,Professional Services,Australia,5,2026-09,2026-09-01,3,Annual,8111.0,64.3,Active,2026-09
+778,CUST-0778,Company 0778,Education,Australia,4,2026-09,2026-09-01,2,Monthly,1221.0,46.2,Active,2026-09
+779,CUST-0779,Company 0779,Finance,United Kingdom,3,2026-09,2026-09-01,1,Monthly,478.0,72.0,Churned,2026-09
+780,CUST-0780,Company 0780,Media,United States,3,2026-09,2026-09-01,2,Monthly,2063.0,65.3,Active,2026-09
+781,CUST-0781,Company 0781,Technology,United Kingdom,3,2026-09,2026-09-01,2,Annual,1089.0,65.4,Active,2026-09
+782,CUST-0782,Company 0782,Healthcare,United States,6,2026-09,2026-09-01,3,Annual,17571.0,48.2,Active,2026-09
+783,CUST-0783,Company 0783,Professional Services,Nigeria,3,2026-09,2026-09-01,1,Annual,623.0,13.8,Active,2026-09
+784,CUST-0784,Company 0784,Media,India,1,2026-09,2026-09-01,2,Annual,1392.0,70.4,Active,2026-09
+785,CUST-0785,Company 0785,Media,Australia,2,2026-09,2026-09-01,1,Monthly,2142.0,83.5,Active,2026-09
+786,CUST-0786,Company 0786,Technology,Canada,1,2026-09,2026-09-01,1,Monthly,743.0,88.6,Active,2026-09
+787,CUST-0787,Company 0787,Manufacturing,United States,4,2026-09,2026-09-01,1,Monthly,1121.0,98.0,Active,2026-09
+788,CUST-0788,Company 0788,Retail & E-commerce,,5,2026-10,2026-10-01,3,Monthly,10442.0,58.2,Active,2026-10
+789,CUST-0789,Company 0789,Manufacturing,Nigeria,6,2026-10,2026-10-01,3,Annual,13341.0,69.8,Active,2026-10
+790,CUST-0790,Company 0790,Healthcare,United States,2,2026-10,2026-10-01,2,Monthly,2999.0,44.4,Churned,2026-10
+791,CUST-0791,Company 0791,Manufacturing,United States,3,2026-10,2026-10-01,2,Monthly,1071.0,98.0,Churned,2026-10
+792,CUST-0792,Company 0792,Media,Canada,3,2026-10,2026-10-01,1,Annual,787.0,50.3,Active,2026-10
+793,CUST-0793,Company 0793,Healthcare,Germany,4,2026-10,2026-10-01,2,Annual,1062.0,52.7,Active,2026-10
+794,CUST-0794,Company 0794,Manufacturing,INDIA,1,2026-10,2026-10-01,1,Annual,1020.0,66.9,Active,2026-10
+795,CUST-0795,Company 0795,Media,United Kingdom,3,2026-10,2026-10-01,3,Monthly,1225.0,29.4,Active,2026-10
+796,CUST-0796,Company 0796,Professional Services,Australia,6,2026-10,2026-10-01,2,Monthly,6552.0,73.8,Active,2026-10
+797,CUST-0797,Company 0797,Finance,Germany,1,2026-10,2026-10-01,2,Monthly,1876.0,63.3,Active,2026-10
+798,CUST-0798,Company 0798,Healthcare,United States,3,2026-10,2026-10-01,2,Annual,1189.0,43.8,Active,2026-10
+799,CUST-0799,Company 0799,Healthcare,India,4,2026-10,2026-10-01,3,Monthly,2842.0,35.9,Active,2026-10
+800,CUST-0800,Company 0800,Manufacturing,United States,3,2026-10,2026-10-01,1,Monthly,482.0,43.9,Churned,2026-10
+801,CUST-0801,Company 0801,Education,,2,2026-10,2026-10-01,1,Monthly,1224.0,35.5,Churned,2026-10
+802,CUST-0802,Company 0802,Manufacturing,Canada,5,2026-10,2026-10-01,1,Annual,3656.0,71.5,Active,2026-10
+803,CUST-0803,Company 0803,Retail & E-commerce,United States,4,2026-10,2026-10-01,2,Monthly,1459.0,68.7,Active,2026-10
+804,CUST-0804,Company 0804,Media,United Kingdom,6,2026-10,2026-10-01,2,Annual,10321.0,98.0,Active,2026-10
+805,CUST-0805,Company 0805,Education,Netherlands,1,2026-10,2026-10-01,1,Monthly,1005.0,98.0,Active,2026-10
+806,CUST-0806,Company 0806,Finance,United States,3,2026-10,2026-10-01,1,Annual,923.0,67.1,Active,2026-10
+807,CUST-0807,Company 0807,Technology,India,4,2026-10,2026-10-01,1,Monthly,1579.0,67.7,Active,2026-10
+808,CUST-0808,Company 0808,Manufacturing,Australia,5,2026-10,2026-10-01,3,Annual,7086.0,73.5,Active,2026-10
+809,CUST-0809,Company 0809,Manufacturing,United States,2,2026-10,2026-10-01,1,Annual,3501.0,81.5,Active,2026-10
+810,CUST-0810,Company 0810,Professional Services,United States,6,2026-10,2026-10-01,3,Annual,12676.0,69.8,Active,2026-10
+811,CUST-0811,Company 0811,Professional Services,United Kingdom,4,2026-10,2026-10-01,2,Monthly,2079.0,66.0,Active,2026-10
+812,CUST-0812,Company 0812,Technology,United States,2,2026-10,2026-10-01,3,Annual,4842.0,85.2,Active,2026-10
+813,CUST-0813,Company 0813,Technology,United States,3,2026-10,2026-10-01,1,Monthly,942.0,30.3,Churned,2026-10
+814,CUST-0814,Company 0814,Professional Services,United States,3,2026-10,2026-10-01,1,Annual,924.0,87.9,Active,2026-10
+815,CUST-0815,Company 0815,Education,Nigeria,3,2026-10,2026-10-01,1,Monthly,720.0,87.8,Active,2026-10
+816,CUST-0816,Company 0816,Healthcare,Germany,2,2026-10,2026-10-01,1,Annual,2814.0,92.5,Active,2026-10
+817,CUST-0817,Company 0817,,Nigeria,2,2026-10,2026-10-01,2,Monthly,4404.0,58.7,Active,2026-10
+818,CUST-0818,Company 0818,Finance,Australia,4,2026-10,2026-10-01,1,Monthly,1846.0,61.6,Active,2026-10
+819,CUST-0819,Company 0819,Manufacturing,United States,1,2026-10,2026-10-01,2,Monthly,1117.0,76.0,Churned,2026-10
+820,CUST-0820,Company 0820,Finance,United States,1,2026-10,2026-10-01,3,Annual,2185.0,61.0,Active,2026-10
+821,CUST-0821,Company 0821,Manufacturing,United Kingdom,3,2026-10,2026-10-01,1,Monthly,498.0,29.4,Churned,2026-10
+822,CUST-0822,Company 0822,Media,Netherlands,5,2026-10,2026-10-01,3,Annual,4588.0,91.7,Active,2026-10
+823,CUST-0823,Company 0823,Professional Services,Germany,4,2026-10,2026-10-01,2,Monthly,1346.0,47.1,Active,2026-10
+824,CUST-0824,Company 0824,Healthcare,United States,1,2026-10,2026-10-01,2,Monthly,1587.0,98.0,Active,2026-10
+825,CUST-0825,Company 0825,Technology,Germany,2,2026-10,2026-10-01,1,Annual,3225.0,43.5,Churned,2026-10
+826,CUST-0826,Company 0826,Professional Services,United States,6,2026-10,2026-10-01,3,Annual,11809.0,68.5,Active,2026-10
+827,CUST-0827,Company 0827,Retail & E-commerce,Australia,1,2026-10,2026-10-01,2,Annual,2077.0,34.8,Active,2026-10
+828,CUST-0828,Company 0828,Retail & E-commerce,United States,2,2026-10,2026-10-01,2,Annual,4826.0,49.3,Active,2026-10
+829,CUST-0829,Company 0829,Professional Services,Canada,3,2026-10,2026-10-01,2,Annual,1744.0,48.2,Active,2026-10
+830,CUST-0830,Company 0830,Retail & E-commerce,Nigeria,2,2026-10,2026-10-01,2,Monthly,4061.0,73.4,Active,2026-10
+831,CUST-0831,Company 0831,Finance,Germany,3,2026-10,2026-10-01,2,Monthly,1303.0,40.4,Churned,2026-10
+832,CUST-0832,Company 0832,Education,India,1,2026-10,2026-10-01,2,Annual,1680.0,58.5,Active,2026-10
+833,CUST-0833,Company 0833,Professional Services,Nigeria,1,2026-10,2026-10-01,1,Monthly,1234.0,63.7,Active,2026-10
+834,CUST-0834,Company 0834,Professional Services,Germany,4,2026-10,2026-10-01,3,Annual,3232.0,80.7,Active,2026-10
+835,CUST-0835,Company 0835,Education,United States,5,2026-10,2026-10-01,3,Monthly,8480.0,67.7,Active,2026-10
+836,CUST-0836,Company 0836,Technology,Germany,1,2026-10,2026-10-01,1,Annual,1124.0,71.0,Active,2026-10
+837,CUST-0837,Company 0837,Education,Germany,5,2026-10,2026-10-01,1,Monthly,4048.0,61.4,Active,2026-10
+838,CUST-0838,Company 0838,Manufacturing,United Kingdom,3,2026-10,2026-10-01,2,Monthly,1029.0,37.7,Active,2026-10
+839,CUST-0839,Company 0839,Manufacturing,United States,1,2026-11,2026-11-01,2,Annual,1839.0,84.8,Active,2026-11
+840,CUST-0840,Company 0840,Manufacturing,United Kingdom,3,2026-11,2026-11-01,2,Annual,1785.0,94.4,Active,2026-11
+841,CUST-0841,Company 0841,Manufacturing,United States,6,2026-11,2026-11-01,3,Monthly,16712.0,60.4,Active,2026-11
+842,CUST-0842,Company 0842,Professional Services,United States,1,2026-11,2026-11-01,3,Annual,2603.0,53.2,Active,2026-11
+843,CUST-0843,Company 0843,Finance,United States,2,2026-11,2026-11-01,2,Monthly,4628.0,26.5,Active,2026-11
+844,CUST-0844,Company 0844,Professional Services,United States,2,2026-11,2026-11-01,1,Monthly,3355.0,65.8,Active,2026-11
+845,CUST-0845,Company 0845,Retail & E-commerce,Nigeria,1,2026-11,2026-11-01,1,Annual,771.0,42.5,Active,2026-11
+846,CUST-0846,Company 0846,Manufacturing,United States,2,2026-11,2026-11-01,2,Monthly,3992.0,72.2,Active,2026-11
+847,CUST-0847,Company 0847,Education,Australia,5,2026-11,2026-11-01,3,Annual,10134.0,92.8,Active,2026-11
+848,CUST-0848,Company 0848,Finance,Canada,6,2026-11,2026-11-01,2,Monthly,7805.0,65.1,Active,2026-11
+849,CUST-0849,Company 0849,Media,India,1,2026-11,2026-11-01,2,Monthly,1451.0,54.2,Active,2026-11
+850,CUST-0850,Company 0850,Technology,United Kingdom,4,2026-11,2026-11-01,2,Monthly,2244.0,46.9,Active,2026-11
+851,CUST-0851,Company 0851,Professional Services,Germany,2,2026-11,2026-11-01,1,Monthly,2824.0,90.4,Active,2026-11
+852,CUST-0852,Company 0852,Media,Australia,1,2026-11,2026-11-01,2,Monthly,1091.0,46.4,Active,2026-11
+853,CUST-0853,Company 0853,Retail & E-commerce,United Kingdom,1,2026-11,2026-11-01,1,Annual,870.0,41.4,Active,2026-11
+854,CUST-0854,Company 0854,Manufacturing,India,1,2026-11,2026-11-01,1,Monthly,928.0,95.1,Active,2026-11
+855,CUST-0855,Company 0855,Education,United States,6,2026-11,2026-11-01,3,Monthly,12466.0,57.6,Active,2026-11
+856,CUST-0856,Company 0856,Manufacturing,Nigeria,3,2026-11,2026-11-01,1,Annual,467.0,53.7,Active,2026-11
+857,CUST-0857,Company 0857,Finance,United States,4,2026-11,2026-11-01,2,Monthly,1717.0,95.4,Active,2026-11
+858,CUST-0858,Company 0858,Healthcare,United States,2,2026-11,2026-11-01,1,Monthly,2883.0,62.7,Active,2026-11
+859,CUST-0859,Company 0859,Education,Germany,4,2026-11,2026-11-01,2,Annual,2077.0,74.3,Active,2026-11
+860,CUST-0860,Company 0860,Healthcare,Canada,1,2026-11,2026-11-01,2,Annual,1218.0,60.4,Active,2026-11
+861,CUST-0861,Company 0861,Finance,Australia,1,2026-11,2026-11-01,2,Annual,1833.0,71.7,Active,2026-11
+862,CUST-0862,Company 0862,,United States,1,2026-11,2026-11-01,1,Monthly,642.0,71.9,Active,2026-11
+863,CUST-0863,Company 0863,Media,United States,4,2026-11,2026-11-01,3,Annual,2778.0,70.6,Active,2026-11
+864,CUST-0864,Company 0864,Manufacturing,Netherlands,2,2026-11,2026-11-01,2,Annual,4342.0,76.8,Active,2026-11
+865,CUST-0865,Company 0865,Manufacturing,United Kingdom,2,2026-11,2026-11-01,1,Monthly,1971.0,47.9,Active,2026-11
+866,CUST-0866,Company 0866,Technology,United States,6,2026-11,2026-11-01,3,Monthly,14648.0,69.7,Churned,2026-11
+867,CUST-0867,Company 0867,Media,Netherlands,6,2026-11,2026-11-01,3,Annual,8049.0,74.2,Active,2026-11
+868,CUST-0868,Company 0868,Education,India,2,2026-11,2026-11-01,1,Monthly,1999.0,60.8,Active,2026-11
+869,CUST-0869,Company 0869,Finance,Canada,1,2026-11,2026-11-01,2,Monthly,1392.0,69.7,Active,2026-11
+870,CUST-0870,Company 0870,Manufacturing,United States,3,2026-11,2026-11-01,2,Annual,1166.0,58.4,Active,2026-11
+871,CUST-0871,Company 0871,Healthcare,Nigeria,4,2026-11,2026-11-01,2,Monthly,1094.0,52.6,Active,2026-11
+872,CUST-0872,Company 0872,Technology,United States,3,2026-11,2026-11-01,1,Annual,854.0,35.9,Active,2026-11
+873,CUST-0873,Company 0873,Technology,Nigeria,4,2026-11,2026-11-01,2,Monthly,1987.0,98.0,Active,2026-11
+874,CUST-0874,Company 0874,Technology,,4,2026-11,2026-11-01,2,Monthly,1366.0,53.5,Active,2026-11
+875,CUST-0875,Company 0875,Technology,Australia,3,2026-11,2026-11-01,1,Monthly,513.0,40.1,Active,2026-11
+876,CUST-0876,Company 0876,Education,United States,5,2026-11,2026-11-01,2,Monthly,5867.0,24.7,Active,2026-11
+877,CUST-0877,Company 0877,Media,India,1,2026-11,2026-11-01,2,Monthly,637.0,95.8,Active,2026-11
+878,CUST-0878,Company 0878,Finance,United Kingdom,6,2026-11,2026-11-01,2,Annual,7911.0,79.6,Active,2026-11
+879,CUST-0879,Company 0879,Media,United States,5,2026-11,2026-11-01,2,Monthly,5550.0,89.9,Active,2026-11
+880,CUST-0880,Company 0880,Media,India,2,2026-11,2026-11-01,3,Monthly,4648.0,70.0,Active,2026-11
+881,CUST-0881,Company 0881,Professional Services,Australia,1,2026-11,2026-11-01,2,Monthly,2050.0,73.4,Active,2026-11
+882,CUST-0882,Company 0882,Manufacturing,United States,3,2026-11,2026-11-01,1,Monthly,615.0,39.8,Churned,2026-11
+883,CUST-0883,Company 0883,Healthcare,United States,2,2026-11,2026-11-01,2,Annual,3567.0,9.0,Active,2026-11
+884,CUST-0884,Company 0884,Retail & E-commerce,Germany,3,2026-11,2026-11-01,1,Monthly,648.0,51.9,Active,2026-11
+885,CUST-0885,Company 0885,Finance,United States,3,2026-11,2026-11-01,1,Monthly,542.0,32.9,Churned,2026-11
+886,CUST-0886,Company 0886,Technology,United States,1,2026-11,2026-11-01,2,Annual,1483.0,98.0,Active,2026-11
+887,CUST-0887,Company 0887,Finance,Netherlands,2,2026-11,2026-11-01,2,Annual,5710.0,98.0,Active,2026-11
+888,CUST-0888,Company 0888,Healthcare,Germany,5,2026-11,2026-11-01,2,Monthly,5743.0,42.1,Active,2026-11
+889,CUST-0889,Company 0889,Media,Canada,1,2026-12,2026-12-01,2,Monthly,2053.0,58.5,Active,2026-12
+890,CUST-0890,Company 0890,Technology,United Kingdom,3,2026-12,2026-12-01,1,Annual,553.0,43.5,Active,2026-12
+891,CUST-0891,Company 0891,Technology,Australia,2,2026-12,2026-12-01,2,Annual,3581.0,50.3,Active,2026-12
+892,CUST-0892,Company 0892,Retail & E-commerce,Australia,5,2026-12,2026-12-01,2,Annual,5369.0,26.9,Active,2026-12
+893,CUST-0893,Company 0893,Finance,,3,2026-12,2026-12-01,1,Monthly,610.0,55.3,Active,2026-12
+894,CUST-0894,Company 0894,Finance,United States,3,2026-12,2026-12-01,1,Monthly,625.0,52.3,Active,2026-12
+895,CUST-0895,Company 0895,Professional Services,India,1,2026-12,2026-12-01,1,Annual,990.0,73.4,Active,2026-12
+896,CUST-0896,Company 0896,Media,Netherlands,1,2026-12,2026-12-01,2,Annual,1736.0,75.3,Active,2026-12
+897,CUST-0897,Company 0897,Media,United Kingdom,3,2026-12,2026-12-01,1,Monthly,883.0,81.2,Active,2026-12
+898,CUST-0898,Company 0898,Healthcare,Canada,5,2026-12,2026-12-01,1,Monthly,5169.0,78.8,Active,2026-12
+899,CUST-0899,Company 0899,Retail & E-commerce,Netherlands,4,2026-12,2026-12-01,2,Monthly,2097.0,49.3,Active,2026-12
+900,CUST-0900,Company 0900,Retail & E-commerce,United States,1,2026-12,2026-12-01,2,Monthly,1060.0,75.9,Active,2026-12
+901,CUST-0901,Company 0901,Finance,India,2,2026-12,2026-12-01,1,Monthly,2415.0,29.4,Active,2026-12
+902,CUST-0902,Company 0902,Manufacturing,United States,3,2026-12,2026-12-01,2,Annual,1168.0,29.1,Active,2026-12
+903,CUST-0903,Company 0903,Technology,Netherlands,2,2026-12,2026-12-01,1,Annual,2337.0,53.5,Active,2026-12
+904,CUST-0904,Company 0904,Finance,United States,1,2026-12,2026-12-01,2,Annual,1688.0,60.3,Active,2026-12
+905,CUST-0905,Company 0905,Retail & E-commerce,Germany,2,2026-12,2026-12-01,2,Annual,3324.0,53.7,Active,2026-12
+906,CUST-0906,Company 0906,Healthcare,United Kingdom,1,2026-12,2026-12-01,3,Monthly,1573.0,5.0,Active,2026-12
+907,CUST-0907,Company 0907,Manufacturing,,1,2026-12,2026-12-01,3,Monthly,1151.0,77.1,Active,2026-12
+908,CUST-0908,Company 0908,Finance,United States,2,2026-12,2026-12-01,2,Annual,3075.0,59.3,Active,2026-12
+909,CUST-0909,Company 0909,Education,Canada,1,2026-12,2026-12-01,1,Monthly,679.0,57.9,Active,2026-12
+910,CUST-0910,Company 0910,Technology,Germany,2,2026-12,2026-12-01,1,Monthly,2354.0,28.2,Active,2026-12
+911,CUST-0911,Company 0911,Professional Services,Germany,3,2026-12,2026-12-01,1,Annual,607.0,57.3,Active,2026-12
+912,CUST-0912,Company 0912,Retail & E-commerce,Germany,3,2026-12,2026-12-01,2,Annual,1031.0,66.4,Active,2026-12
+913,CUST-0913,Company 0913,Media,United States,4,2026-12,2026-12-01,2,Monthly,3625.0,84.4,Active,2026-12
+914,CUST-0914,Company 0914,Media,United States,3,2026-12,2026-12-01,2,Monthly,1152.0,65.9,Active,2026-12
+915,CUST-0915,Company 0915,Media,Germany,1,2026-12,2026-12-01,1,Monthly,636.0,51.0,Active,2026-12
+916,CUST-0916,Company 0916,Manufacturing,United States,1,2026-12,2026-12-01,1,Annual,883.0,47.0,Active,2026-12
+917,CUST-0917,Company 0917,Technology,Netherlands,2,2026-12,2026-12-01,1,Monthly,2560.0,74.1,Active,2026-12
+918,CUST-0918,Company 0918,Retail & E-commerce,Netherlands,1,2026-12,2026-12-01,1,Annual,816.0,12.0,Active,2026-12
+919,CUST-0919,Company 0919,Technology,United States,3,2026-12,2026-12-01,1,Monthly,711.0,44.1,Active,2026-12
+920,CUST-0920,Company 0920,Retail & E-commerce,United States,2,2026-12,2026-12-01,2,Monthly,3910.0,59.2,Active,2026-12
+921,CUST-0921,Company 0921,Finance,United States,2,2026-12,2026-12-01,2,Annual,3382.0,70.3,Active,2026-12
+922,CUST-0922,Company 0922,,United Kingdom,4,2026-12,2026-12-01,2,Monthly,1474.0,48.7,Active,2026-12
+923,CUST-0923,Company 0923,Professional Services,Canada,1,2026-12,2026-12-01,3,Annual,1579.0,67.8,Active,2026-12
+924,CUST-0924,Company 0924,Finance,Australia,2,2026-12,2026-12-01,1,Monthly,2679.0,11.0,Active,2026-12
+925,CUST-0925,Company 0925,Education,United States,5,2026-12,2026-12-01,3,Annual,7508.0,87.0,Active,2026-12
+926,CUST-0926,Company 0926,Finance,United States,6,2026-12,2026-12-01,3,Annual,14027.0,84.0,Active,2026-12
+927,CUST-0927,Company 0927,Education,Netherlands,3,2026-12,2026-12-01,1,Monthly,866.0,65.3,Active,2026-12
+928,CUST-0928,Company 0928,Professional Services,Nigeria,3,2026-12,2026-12-01,2,Annual,1556.0,39.5,Active,2026-12
+929,CUST-0929,Company 0929,Media,Germany,2,2026-12,2026-12-01,2,Annual,2487.0,78.1,Active,2026-12
+930,CUST-0930,Company 0930,Healthcare,United States,2,2026-12,2026-12-01,2,Annual,3501.0,48.5,Active,2026-12
+931,CUST-0931,Company 0931,Healthcare,United States,4,2026-12,2026-12-01,1,Annual,967.0,98.0,Active,2026-12
+932,CUST-0932,Company 0932,Education,United States,3,2026-12,2026-12-01,2,Annual,1162.0,8.7,Active,2026-12
+933,CUST-0933,Company 0933,Manufacturing,United States,1,2026-12,2026-12-01,2,Monthly,1248.0,75.6,Active,2026-12
+934,CUST-0934,Company 0934,Retail & E-commerce,Nigeria,3,2026-12,2026-12-01,1,Monthly,613.0,15.1,Active,2026-12
+935,CUST-0935,Company 0935,Healthcare,United States,1,2026-12,2026-12-01,2,Annual,990.0,67.0,Active,2026-12
+936,CUST-0936,Company 0936,Manufacturing,Nigeria,1,2026-12,2026-12-01,3,Annual,2298.0,73.5,Active,2026-12
+937,CUST-0937,Company 0937,Technology,India,5,2026-12,2026-12-01,2,Monthly,5322.0,74.7,Active,2026-12
+938,CUST-0938,Company 0938,Technology,United States,2,2026-12,2026-12-01,2,Monthly,2928.0,82.3,Active,2026-12
+939,CUST-0939,Company 0939,Professional Services,India,2,2026-12,2026-12-01,3,Monthly,5063.0,78.0,Active,2026-12
+605,CUST-0605,Company 0605,Professional Services,United States,4,2026-06,2026-06-01,2,Annual,2498.0,86.9,Active,2026-06
+528,CUST-0528,Company 0528,Technology,Canada,4,2026-04,2026-04-01,2,Monthly,2224.0,80.2,Active,2026-04
+894,CUST-0894,Company 0894,Finance,United States,3,2026-12,2026-12-01,1,Monthly,625.0,52.3,Active,2026-12
+196,CUST-0196,Company 0196,Technology,India,1,2025-07,2025-07-01,1,Monthly,991.0,44.6,Churned,2025-07
+423,CUST-0423,Company 0423,,Canada,4,2026-01,2026-01-01,2,Monthly,1594.0,77.9,Active,2026-01
+924,CUST-0924,Company 0924,Finance,Australia,2,2026-12,2026-12-01,1,Monthly,2679.0,11.0,Active,2026-12
+554,CUST-0554,Company 0554,Manufacturing,United States,3,2026-05,2026-05-01,1,Monthly,721.0,60.5,Active,2026-05
+224,CUST-0224,Company 0224,Manufacturing,Nigeria,6,2025-08,2025-08-01,2,Annual,8380.0,38.2,Active,2025-08
+724,CUST-0724,Company 0724,Finance,Germany,2,2026-08,2026-08-01,1,Monthly,2767.0,61.6,Active,2026-08
+249,CUST-0249,Company 0249,Education,,4,2025-09,2025-09-01,2,Annual,2446.0,85.7,Active,2025-09
+79,CUST-0079,Company 0079,Media,United Kingdom,1,2025-03,2025-03-01,2,Monthly,1356.0,72.5,Churned,2025-03
+536,CUST-0536,Company 0536,Media,Nigeria,4,2026-04,2026-04-01,3,Annual,2225.0,91.1,Active,2026-04
