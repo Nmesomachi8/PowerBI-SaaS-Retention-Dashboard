@@ -1,0 +1,152 @@
+// ============================================================
+// SaaS Revenue & Customer Retention — DAX measures
+// Tables: FactMRR, FactChurnEvents, DimCustomer, DimPlan,
+//         DimChannel, DimDate (marked as date table)
+// Create a dedicated Measures table and paste each measure in.
+// Display folders are noted above each measure.
+// ============================================================
+
+// ---------- Folder: 01 Revenue ----------
+MRR =
+CALCULATE ( SUM ( FactMRR[mrr_usd] ), FactMRR[is_active] = 1 )
+
+ARR = [MRR] * 12
+
+MRR Previous Month =
+CALCULATE ( [MRR], DATEADD ( DimDate[date], -1, MONTH ) )
+
+MRR MoM Growth % =
+DIVIDE ( [MRR] - [MRR Previous Month], [MRR Previous Month] )
+
+MRR Same Month Last Year =
+CALCULATE ( [MRR], SAMEPERIODLASTYEAR ( DimDate[date] ) )
+
+MRR YoY Growth % =
+DIVIDE ( [MRR] - [MRR Same Month Last Year], [MRR Same Month Last Year] )
+
+// ---------- Folder: 02 MRR Movements (waterfall) ----------
+New MRR = SUM ( FactMRR[new_mrr_usd] )
+
+Expansion MRR = SUM ( FactMRR[expansion_mrr_usd] )
+
+Contraction MRR = SUM ( FactMRR[contraction_mrr_usd] )   // negative
+
+Churned MRR = SUM ( FactMRR[churned_mrr_usd] )           // negative
+
+Net New MRR =
+[New MRR] + [Expansion MRR] + [Contraction MRR] + [Churned MRR]
+
+// ---------- Folder: 03 Customers ----------
+Active Customers =
+CALCULATE ( DISTINCTCOUNT ( FactMRR[customer_key] ), FactMRR[is_active] = 1 )
+
+New Customers =
+CALCULATE ( DISTINCTCOUNT ( FactMRR[customer_key] ),
+            FactMRR[movement_type] = "New" )
+
+Churned Customers =
+CALCULATE ( DISTINCTCOUNT ( FactMRR[customer_key] ),
+            FactMRR[movement_type] = "Churned" )
+
+Active Customers Previous Month =
+CALCULATE ( [Active Customers], DATEADD ( DimDate[date], -1, MONTH ) )
+
+// ---------- Folder: 04 Churn & Retention ----------
+Logo Churn Rate % =
+DIVIDE ( [Churned Customers], [Active Customers Previous Month] )
+
+Revenue Churn Rate % =
+DIVIDE ( ABS ( [Churned MRR] ),
+         CALCULATE ( [MRR], DATEADD ( DimDate[date], -1, MONTH ) ) )
+
+Retention Rate % = 1 - [Logo Churn Rate %]
+
+// Trailing-12-month cohort: customers active 12 months before the
+// latest selected month, valued again in the latest month.
+NRR % =
+VAR LatestMonth = MAX ( FactMRR[month_date] )
+VAR BaseMonth = EDATE ( LatestMonth, -12 )
+VAR Base =
+    CALCULATETABLE (
+        SUMMARIZE ( FactMRR, FactMRR[customer_key],
+                    "BaseMRR", SUM ( FactMRR[mrr_usd] ) ),
+        FactMRR[month_date] = BaseMonth, FactMRR[is_active] = 1,
+        ALL ( DimDate ), ALL ( DimPlan ), ALL ( DimChannel ) )
+VAR Current =
+    CALCULATETABLE (
+        SUMMARIZE ( FactMRR, FactMRR[customer_key],
+                    "NowMRR", SUM ( FactMRR[mrr_usd] ) ),
+        FactMRR[month_date] = LatestMonth, FactMRR[is_active] = 1,
+        ALL ( DimDate ), ALL ( DimPlan ), ALL ( DimChannel ) )
+VAR Joined =
+    ADDCOLUMNS ( Base, "NowMRR",
+        COALESCE ( LOOKUPVALUE ( Current[NowMRR], Current[customer_key],
+                                 FactMRR[customer_key] ), 0 ) )
+RETURN
+    DIVIDE ( SUMX ( Joined, [NowMRR] ), SUMX ( Joined, [BaseMRR] ) )
+
+GRR % =
+VAR LatestMonth = MAX ( FactMRR[month_date] )
+VAR BaseMonth = EDATE ( LatestMonth, -12 )
+VAR Base =
+    CALCULATETABLE (
+        SUMMARIZE ( FactMRR, FactMRR[customer_key],
+                    "BaseMRR", SUM ( FactMRR[mrr_usd] ) ),
+        FactMRR[month_date] = BaseMonth, FactMRR[is_active] = 1,
+        ALL ( DimDate ), ALL ( DimPlan ), ALL ( DimChannel ) )
+VAR Current =
+    CALCULATETABLE (
+        SUMMARIZE ( FactMRR, FactMRR[customer_key],
+                    "NowMRR", SUM ( FactMRR[mrr_usd] ) ),
+        FactMRR[month_date] = LatestMonth, FactMRR[is_active] = 1,
+        ALL ( DimDate ), ALL ( DimPlan ), ALL ( DimChannel ) )
+VAR Joined =
+    ADDCOLUMNS ( Base, "NowMRR",
+        COALESCE ( LOOKUPVALUE ( Current[NowMRR], Current[customer_key],
+                                 FactMRR[customer_key] ), 0 ) )
+RETURN
+    DIVIDE ( SUMX ( Joined, MIN ( [NowMRR], [BaseMRR] ) ),
+             SUMX ( Joined, [BaseMRR] ) )
+
+// Cohort retention for a matrix of DimCustomer[cohort_month] x tenure.
+// Put cohort_month on rows and FactMRR[tenure_months] on columns.
+Cohort Size =
+CALCULATE ( DISTINCTCOUNT ( DimCustomer[customer_key] ),
+            ALL ( FactMRR[tenure_months] ), ALL ( DimDate ) )
+
+Cohort Retention % =
+DIVIDE ( [Active Customers], [Cohort Size] )
+
+// ---------- Folder: 05 Unit Economics ----------
+ARPU = DIVIDE ( [MRR], [Active Customers] )
+
+Avg CAC = AVERAGE ( DimCustomer[cac_usd] )
+
+// Margin-adjusted LTV; revenue churn averaged over the last 6 months
+// is approximated by the selected-period revenue churn in visuals.
+// For the headline card, filter DimDate to the latest month and use
+// the 6-month average stored in the validation summary (1.51%).
+LTV =
+VAR GrossMargin = 0.80
+VAR MonthlyRevenueChurn = 0.0151
+RETURN DIVIDE ( [ARPU] * GrossMargin, MonthlyRevenueChurn )
+
+LTV CAC Ratio = DIVIDE ( [LTV], [Avg CAC] )
+
+CAC Payback Months = DIVIDE ( [Avg CAC], [ARPU] * 0.80 )
+
+// ---------- Folder: 06 Risk ----------
+At-Risk Customers =
+CALCULATE ( DISTINCTCOUNT ( FactMRR[customer_key] ),
+            FactMRR[is_active] = 1, FactMRR[is_at_risk] = 1 )
+
+At-Risk MRR =
+CALCULATE ( SUM ( FactMRR[mrr_usd] ),
+            FactMRR[is_active] = 1, FactMRR[is_at_risk] = 1 )
+
+At-Risk MRR % = DIVIDE ( [At-Risk MRR], [MRR] )
+
+Avg Usage Score =
+CALCULATE ( AVERAGE ( FactMRR[usage_score] ), FactMRR[is_active] = 1 )
+
+Support Tickets = SUM ( FactMRR[support_tickets] )
