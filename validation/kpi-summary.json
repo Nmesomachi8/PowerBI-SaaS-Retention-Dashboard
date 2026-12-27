@@ -1,0 +1,113 @@
+{
+  "period": "2025-01 to 2026-12",
+  "latest_month": "2026-12",
+  "total_customers_ever": 939,
+  "active_customers_latest": 662,
+  "churned_customers_total": 277,
+  "mrr_latest": 217372.63,
+  "arr_latest": 2608471.56,
+  "mrr_prior_month": 205308.28,
+  "mrr_mom_growth_pct": 5.88,
+  "mrr_year_ago": 77486.77,
+  "mrr_yoy_growth_pct": 180.5,
+  "active_customers_year_ago": 304,
+  "avg_monthly_logo_churn_pct_12m": 3.67,
+  "avg_monthly_revenue_churn_pct_12m": 1.98,
+  "avg_monthly_revenue_churn_pct_6m": 1.51,
+  "retention_rate_pct_12m": 96.33,
+  "nrr_pct": 112.4,
+  "grr_pct": 83.2,
+  "arpu_usd": 328.36,
+  "ltv_usd": 17401.15,
+  "avg_cac_usd": 2860.52,
+  "ltv_cac_ratio": 6.08,
+  "ttm_movements_usd": {
+    "new": 131990.65,
+    "expansion": 42197.76,
+    "contraction": -4345.38,
+    "churned": -29957.21
+  },
+  "at_risk_customers": 104,
+  "at_risk_mrr_usd": 31932.07,
+  "at_risk_mrr_pct": 14.7,
+  "churn_by_plan": {
+    "Enterprise": {
+      "customers_ever": 205,
+      "churned": 19,
+      "cumulative_churn_pct": 9.3,
+      "avg_monthly_logo_churn_pct": 1.13
+    },
+    "Growth": {
+      "customers_ever": 379,
+      "churned": 75,
+      "cumulative_churn_pct": 19.8,
+      "avg_monthly_logo_churn_pct": 2.84
+    },
+    "Starter": {
+      "customers_ever": 427,
+      "churned": 183,
+      "cumulative_churn_pct": 42.9,
+      "avg_monthly_logo_churn_pct": 6.41
+    }
+  },
+  "churn_by_channel": {
+    "Organic Search": {
+      "customers_ever": 241,
+      "churned": 58,
+      "cumulative_churn_pct": 24.1,
+      "avg_monthly_logo_churn_pct": 2.94
+    },
+    "Outbound Sales": {
+      "customers_ever": 68,
+      "churned": 15,
+      "cumulative_churn_pct": 22.1,
+      "avg_monthly_logo_churn_pct": 2.57
+    },
+    "Paid Search": {
+      "customers_ever": 199,
+      "churned": 67,
+      "cumulative_churn_pct": 33.7,
+      "avg_monthly_logo_churn_pct": 4.55
+    },
+    "Partner": {
+      "customers_ever": 78,
+      "churned": 3,
+      "cumulative_churn_pct": 3.8,
+      "avg_monthly_logo_churn_pct": 0.45
+    },
+    "Referral": {
+      "customers_ever": 132,
+      "churned": 17,
+      "cumulative_churn_pct": 12.9,
+      "avg_monthly_logo_churn_pct": 1.46
+    },
+    "Social Ads": {
+      "customers_ever": 221,
+      "churned": 117,
+      "cumulative_churn_pct": 52.9,
+      "avg_monthly_logo_churn_pct": 8.85
+    }
+  },
+  "churn_tenure_share_pct": {
+    "1-3 months": 57.4,
+    "4-6 months": 18.1,
+    "7-12 months": 15.5,
+    "13+ months": 9.0
+  },
+  "churn_reason_share_pct": {
+    "Low usage / did not see value": 43.7,
+    "Too expensive": 19.5,
+    "Missing features": 14.4,
+    "Switched to competitor": 10.8,
+    "Business closed / budget cut": 9.0,
+    "Poor support experience": 2.5
+  },
+  "median_tenure_at_churn_months": 3.0,
+  "total_mrr_lost_to_churn_usd": 38795.5,
+  "reconciliation_checks": {
+    "waterfall_latest_month": true,
+    "active_plus_churned_equals_ever": true,
+    "churn_fact_matches_snapshot": true,
+    "no_duplicate_customer_month": true
+  }
+}
