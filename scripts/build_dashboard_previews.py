@@ -1,7 +1,6 @@
 """
-Build the 4 dashboard page previews + model diagram from data/model/*.csv.
-These are the target design for the Power BI report pages (same numbers,
-same layout); recreate them in Power BI Desktop per powerbi/build-guide.md.
+Generate the 4 dashboard page images and model diagram from data/model/*.csv
+for documentation and validation.
 Run from repo root:  python scripts/build_dashboard_previews.py
 """
 import json
