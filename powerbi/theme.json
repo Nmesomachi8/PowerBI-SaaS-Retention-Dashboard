@@ -1,0 +1,18 @@
+{
+  "name": "Esther Purple SaaS",
+  "dataColors": ["#6D28B8", "#0E9594", "#E8A13A", "#C0392B", "#9D4EDD", "#1B1035", "#7FB3B2", "#B388E0"],
+  "background": "#F7F5FB",
+  "foreground": "#1B1035",
+  "tableAccent": "#6D28B8",
+  "visualStyles": {
+    "*": { "*": {
+      "title": [{ "fontSize": 13, "fontFamily": "Segoe UI Semibold", "color": { "solid": { "color": "#1B1035" } } }],
+      "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+      "border": [{ "show": true, "color": { "solid": { "color": "#D9D3E8" } }, "radius": 8 }]
+    } },
+    "card": { "*": {
+      "labels": [{ "fontSize": 26, "fontFamily": "Segoe UI Semibold", "color": { "solid": { "color": "#1B1035" } } }],
+      "categoryLabels": [{ "fontSize": 10, "color": { "solid": { "color": "#6D28B8" } } }]
+    } }
+  }
+}

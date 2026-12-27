@@ -1,0 +1,9 @@
+from_table,from_column,to_table,to_column,cardinality,cross_filter,active
+FactMRR,month_date,DimDate,date,many-to-one,single,yes
+FactMRR,customer_key,DimCustomer,customer_key,many-to-one,single,yes
+FactMRR,plan_key,DimPlan,plan_key,many-to-one,single,yes
+FactMRR,channel_key,DimChannel,channel_key,many-to-one,single,yes
+FactChurnEvents,customer_key,DimCustomer,customer_key,many-to-one,single,yes
+FactChurnEvents,churn_date,DimDate,date,many-to-one,single,yes
+FactChurnEvents,plan_key_at_churn,DimPlan,plan_key,many-to-one,single,yes
+FactChurnEvents,channel_key,DimChannel,channel_key,many-to-one,single,yes
